@@ -12,9 +12,9 @@ if (keyboard_check(ord("D"))) {
 }
 
 shootingDirection = point_direction(x, y, mouse_x, mouse_y);
-if (mouse_check_button(1) and shootingCooldown == false) {
+if (mouse_check_button(mb_left) and shootingCooldown == false) {
 	shootingCooldown = true;
-	alarm[0] = 60;
+	alarm[0] = game_get_speed(gamespeed_fps)*shootCooldownSecs;
 	// Shooting goes here.
 }
 
