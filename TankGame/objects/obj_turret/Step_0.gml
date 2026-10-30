@@ -1,5 +1,8 @@
 if (player == true) {
+	x = obj_player.x;
+	y = obj_player.y;
 	shootingDirection = point_direction(x, y, mouse_x, mouse_y);
+	image_angle = shootingDirection-90;
 	if (mouse_check_button(mb_left) and shootingCooldown == false) {
 		shootingCooldown = true;
 		alarm[0] = game_get_speed(gamespeed_fps)*shootCooldownSecs;
