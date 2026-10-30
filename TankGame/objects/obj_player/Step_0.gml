@@ -10,6 +10,9 @@ if (keyboard_check(ord("A"))) {
 if (keyboard_check(ord("D"))) {
 	direction -= turningSpeed;
 }
+if (!keyboard_check(ord("S")) and !keyboard_check(ord("W"))) {
+	speed = 0;
+}
 
 shootingDirection = point_direction(x, y, mouse_x, mouse_y);
 if (mouse_check_button(mb_left) and shootingCooldown == false) {
