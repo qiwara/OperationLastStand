@@ -1,0 +1,265 @@
+You are using YYP Maker v1.1.5, released in 14-08-2022
+
+
+
+[11-11-2026 13:50:20] Initialized GameMaker Project: TankGame.yyp
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/animcurves
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/extensions
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/fonts
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/notes
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects
+[11-11-2026 13:50:20] Checking obj_turret
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_turret
+[11-11-2026 13:50:20] Checking obj_player
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_player
+[11-11-2026 13:50:20] Checking obj_enemyLightTank
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_enemyLightTank
+[11-11-2026 13:50:20] Checking obj_enemyBullet
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_enemyBullet
+[11-11-2026 13:50:20] Checking obj_enemy
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_enemy
+[11-11-2026 13:50:20] Checking obj_bullet
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_bullet
+[11-11-2026 13:50:20] Checking obj_block
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_block
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_block
+[11-11-2026 13:50:20] Checking obj_block.yy
+[11-11-2026 13:50:20] Parsing C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_block/obj_block.yy
+[11-11-2026 13:50:20] Reading C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_block/obj_block.yy
+[11-11-2026 13:50:20] Par: "folders/Objects" at dir: "C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_block/obj_block.yy"
+[11-11-2026 13:50:20] Found Object: obj_block
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_bullet
+[11-11-2026 13:50:20] Checking Step_0.gml
+[11-11-2026 13:50:20] Checking obj_bullet.yy
+[11-11-2026 13:50:20] Parsing C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_bullet/obj_bullet.yy
+[11-11-2026 13:50:20] Reading C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_bullet/obj_bullet.yy
+[11-11-2026 13:50:20] Par: "folders/Objects" at dir: "C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_bullet/obj_bullet.yy"
+[11-11-2026 13:50:20] Found Object: obj_bullet
+[11-11-2026 13:50:20] Checking Create_0.gml
+[11-11-2026 13:50:20] Checking Collision_obj_block.gml
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_enemy
+[11-11-2026 13:50:20] Checking Step_0.gml
+[11-11-2026 13:50:20] Checking obj_enemy.yy
+[11-11-2026 13:50:20] Parsing C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_enemy/obj_enemy.yy
+[11-11-2026 13:50:20] Reading C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_enemy/obj_enemy.yy
+[11-11-2026 13:50:20] Par: "folders/Objects" at dir: "C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_enemy/obj_enemy.yy"
+[11-11-2026 13:50:20] Found Object: obj_enemy
+[11-11-2026 13:50:20] Checking Create_0.gml
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_enemyBullet
+[11-11-2026 13:50:20] Checking obj_enemyBullet.yy
+[11-11-2026 13:50:20] Parsing C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_enemyBullet/obj_enemyBullet.yy
+[11-11-2026 13:50:20] Reading C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_enemyBullet/obj_enemyBullet.yy
+[11-11-2026 13:50:20] Par: "folders/Objects" at dir: "C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_enemyBullet/obj_enemyBullet.yy"
+[11-11-2026 13:50:20] Found Object: obj_enemyBullet
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_enemyLightTank
+[11-11-2026 13:50:20] Checking Step_0.gml
+[11-11-2026 13:50:20] Checking obj_enemyLightTank.yy
+[11-11-2026 13:50:20] Parsing C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_enemyLightTank/obj_enemyLightTank.yy
+[11-11-2026 13:50:20] Reading C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_enemyLightTank/obj_enemyLightTank.yy
+[11-11-2026 13:50:20] Par: "folders/Objects" at dir: "C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_enemyLightTank/obj_enemyLightTank.yy"
+[11-11-2026 13:50:20] Found Object: obj_enemyLightTank
+[11-11-2026 13:50:20] Checking Draw_0.gml
+[11-11-2026 13:50:20] Checking Create_0.gml
+[11-11-2026 13:50:20] Checking Alarm_0.gml
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_player
+[11-11-2026 13:50:20] Checking Step_0.gml
+[11-11-2026 13:50:20] Checking obj_player.yy
+[11-11-2026 13:50:20] Parsing C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_player/obj_player.yy
+[11-11-2026 13:50:20] Reading C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_player/obj_player.yy
+[11-11-2026 13:50:20] Par: "folders/Objects" at dir: "C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_player/obj_player.yy"
+[11-11-2026 13:50:20] Found Object: obj_player
+[11-11-2026 13:50:20] Checking Destroy_0.gml
+[11-11-2026 13:50:20] Checking Create_0.gml
+[11-11-2026 13:50:20] Checking Collision_obj_enemyBullet.gml
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_turret
+[11-11-2026 13:50:20] Checking Step_0.gml
+[11-11-2026 13:50:20] Checking obj_turret.yy
+[11-11-2026 13:50:20] Parsing C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_turret/obj_turret.yy
+[11-11-2026 13:50:20] Reading C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_turret/obj_turret.yy
+[11-11-2026 13:50:20] Par: "folders/Objects" at dir: "C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/objects/obj_turret/obj_turret.yy"
+[11-11-2026 13:50:20] Found Object: obj_turret
+[11-11-2026 13:50:20] Checking Create_0.gml
+[11-11-2026 13:50:20] Checking Alarm_0.gml
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options
+[11-11-2026 13:50:20] Checking windows
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options/windows
+[11-11-2026 13:50:20] Checking reddit
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options/reddit
+[11-11-2026 13:50:20] Checking operagx
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options/operagx
+[11-11-2026 13:50:20] Checking main
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options/main
+[11-11-2026 13:50:20] Checking mac
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options/mac
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options/mac
+[11-11-2026 13:50:20] Checking options_mac.yy
+[11-11-2026 13:50:20] Parsing C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options/mac/options_mac.yy
+[11-11-2026 13:50:20] Reading C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options/mac/options_mac.yy
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options/main
+[11-11-2026 13:50:20] Checking options_main.yy
+[11-11-2026 13:50:20] Parsing C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options/main/options_main.yy
+[11-11-2026 13:50:20] Reading C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options/main/options_main.yy
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options/operagx
+[11-11-2026 13:50:20] Checking options_operagx.yy
+[11-11-2026 13:50:20] Parsing C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options/operagx/options_operagx.yy
+[11-11-2026 13:50:20] Reading C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options/operagx/options_operagx.yy
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options/reddit
+[11-11-2026 13:50:20] Checking options_reddit.yy
+[11-11-2026 13:50:20] Parsing C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options/reddit/options_reddit.yy
+[11-11-2026 13:50:20] Reading C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options/reddit/options_reddit.yy
+[11-11-2026 13:50:20] Invalid file: options_reddit.yy, will be moved to ___yyp_maker_trash
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options/windows
+[11-11-2026 13:50:20] Checking options_windows.yy
+[11-11-2026 13:50:20] Parsing C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options/windows/options_windows.yy
+[11-11-2026 13:50:20] Reading C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/options/windows/options_windows.yy
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/paths
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/rooms
+[11-11-2026 13:50:20] Checking Room1
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/rooms/Room1
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/rooms/Room1
+[11-11-2026 13:50:20] Checking Room1.yy
+[11-11-2026 13:50:20] Parsing C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/rooms/Room1/Room1.yy
+[11-11-2026 13:50:20] Reading C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/rooms/Room1/Room1.yy
+[11-11-2026 13:50:20] Par: "folders/Rooms" at dir: "C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/rooms/Room1/Room1.yy"
+[11-11-2026 13:50:20] Found Room: Room1
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/scripts
+[11-11-2026 13:50:20] Checking scr_enemy_tank_functions
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/scripts/scr_enemy_tank_functions
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/scripts/scr_enemy_tank_functions
+[11-11-2026 13:50:20] Checking scr_enemy_tank_functions.yy
+[11-11-2026 13:50:20] Parsing C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/scripts/scr_enemy_tank_functions/scr_enemy_tank_functions.yy
+[11-11-2026 13:50:20] Reading C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/scripts/scr_enemy_tank_functions/scr_enemy_tank_functions.yy
+[11-11-2026 13:50:20] Par: "folders/Scripts" at dir: "C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/scripts/scr_enemy_tank_functions/scr_enemy_tank_functions.yy"
+[11-11-2026 13:50:20] Found Script: scr_enemy_tank_functions
+[11-11-2026 13:50:20] Checking scr_enemy_tank_functions.gml
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sequences
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/shaders
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sounds
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites
+[11-11-2026 13:50:20] Checking spr_playerShooting
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerShooting
+[11-11-2026 13:50:20] Checking spr_playerBullet
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerBullet
+[11-11-2026 13:50:20] Checking spr_enemyLightTankTurret
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTankTurret
+[11-11-2026 13:50:20] Checking spr_enemyLightTank
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTank
+[11-11-2026 13:50:20] Checking spr_enemyBullet
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyBullet
+[11-11-2026 13:50:20] Checking spr_bulletPlaceholder
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_bulletPlaceholder
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_bulletPlaceholder
+[11-11-2026 13:50:20] Checking spr_bulletPlaceholder.yy
+[11-11-2026 13:50:20] Parsing C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_bulletPlaceholder/spr_bulletPlaceholder.yy
+[11-11-2026 13:50:20] Reading C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_bulletPlaceholder/spr_bulletPlaceholder.yy
+[11-11-2026 13:50:20] Par: "folders/Sprites" at dir: "C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_bulletPlaceholder/spr_bulletPlaceholder.yy"
+[11-11-2026 13:50:20] Found Sprite: spr_bulletPlaceholder
+[11-11-2026 13:50:20] Checking layers
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_bulletPlaceholder/layers
+[11-11-2026 13:50:20] Checking e413fdf1-e8f2-4a60-8070-6818930163ad.png
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_bulletPlaceholder/layers
+[11-11-2026 13:50:20] Checking e413fdf1-e8f2-4a60-8070-6818930163ad
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_bulletPlaceholder/layers/e413fdf1-e8f2-4a60-8070-6818930163ad
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_bulletPlaceholder/layers/e413fdf1-e8f2-4a60-8070-6818930163ad
+[11-11-2026 13:50:20] Checking 4be224a3-a06a-4261-a20c-cb47a86af3d6.png
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyBullet
+[11-11-2026 13:50:20] Checking spr_enemyBullet.yy
+[11-11-2026 13:50:20] Parsing C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyBullet/spr_enemyBullet.yy
+[11-11-2026 13:50:20] Reading C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyBullet/spr_enemyBullet.yy
+[11-11-2026 13:50:20] Par: "folders/Sprites/Enemies" at dir: "C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyBullet/spr_enemyBullet.yy"
+[11-11-2026 13:50:20] Found Sprite: spr_enemyBullet
+[11-11-2026 13:50:20] Checking layers
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyBullet/layers
+[11-11-2026 13:50:20] Checking 9c63432c-12b1-4fca-aa74-64bcf11ee313.png
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyBullet/layers
+[11-11-2026 13:50:20] Checking 9c63432c-12b1-4fca-aa74-64bcf11ee313
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyBullet/layers/9c63432c-12b1-4fca-aa74-64bcf11ee313
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyBullet/layers/9c63432c-12b1-4fca-aa74-64bcf11ee313
+[11-11-2026 13:50:20] Checking debca7bb-111d-45e1-bfbd-445f644d9679.png
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTank
+[11-11-2026 13:50:20] Checking spr_enemyLightTank.yy
+[11-11-2026 13:50:20] Parsing C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTank/spr_enemyLightTank.yy
+[11-11-2026 13:50:20] Reading C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTank/spr_enemyLightTank.yy
+[11-11-2026 13:50:20] Par: "folders/Sprites/Enemies/LightTank" at dir: "C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTank/spr_enemyLightTank.yy"
+[11-11-2026 13:50:20] Found Sprite: spr_enemyLightTank
+[11-11-2026 13:50:20] Checking layers
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTank/layers
+[11-11-2026 13:50:20] Checking 6888e36d-f23e-40b9-b74b-beae4f8eab7e.png
+[11-11-2026 13:50:20] Checking 575a8655-6ed5-433a-9ad7-60b3058c13b7.png
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTank/layers
+[11-11-2026 13:50:20] Checking 6888e36d-f23e-40b9-b74b-beae4f8eab7e
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTank/layers/6888e36d-f23e-40b9-b74b-beae4f8eab7e
+[11-11-2026 13:50:20] Checking 575a8655-6ed5-433a-9ad7-60b3058c13b7
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTank/layers/575a8655-6ed5-433a-9ad7-60b3058c13b7
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTank/layers/575a8655-6ed5-433a-9ad7-60b3058c13b7
+[11-11-2026 13:50:20] Checking 5501ee9d-ce5f-4eb7-999d-640b2f6ac71a.png
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTank/layers/6888e36d-f23e-40b9-b74b-beae4f8eab7e
+[11-11-2026 13:50:20] Checking 5501ee9d-ce5f-4eb7-999d-640b2f6ac71a.png
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTankTurret
+[11-11-2026 13:50:20] Checking spr_enemyLightTankTurret.yy
+[11-11-2026 13:50:20] Parsing C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTankTurret/spr_enemyLightTankTurret.yy
+[11-11-2026 13:50:20] Reading C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTankTurret/spr_enemyLightTankTurret.yy
+[11-11-2026 13:50:20] Par: "folders/Sprites/Enemies/LightTank" at dir: "C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTankTurret/spr_enemyLightTankTurret.yy"
+[11-11-2026 13:50:20] Found Sprite: spr_enemyLightTankTurret
+[11-11-2026 13:50:20] Checking layers
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTankTurret/layers
+[11-11-2026 13:50:20] Checking d694352d-c416-4095-829a-7a265dea37e1.png
+[11-11-2026 13:50:20] Checking d401eca1-3c53-4324-bceb-b7fd935acb9a.png
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTankTurret/layers
+[11-11-2026 13:50:20] Checking d694352d-c416-4095-829a-7a265dea37e1
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTankTurret/layers/d694352d-c416-4095-829a-7a265dea37e1
+[11-11-2026 13:50:20] Checking d401eca1-3c53-4324-bceb-b7fd935acb9a
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTankTurret/layers/d401eca1-3c53-4324-bceb-b7fd935acb9a
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTankTurret/layers/d401eca1-3c53-4324-bceb-b7fd935acb9a
+[11-11-2026 13:50:20] Checking 5a4e0781-1dde-44ee-91d7-e4c0ffb465eb.png
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_enemyLightTankTurret/layers/d694352d-c416-4095-829a-7a265dea37e1
+[11-11-2026 13:50:20] Checking 5a4e0781-1dde-44ee-91d7-e4c0ffb465eb.png
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerBullet
+[11-11-2026 13:50:20] Checking spr_playerBullet.yy
+[11-11-2026 13:50:20] Parsing C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerBullet/spr_playerBullet.yy
+[11-11-2026 13:50:20] Reading C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerBullet/spr_playerBullet.yy
+[11-11-2026 13:50:20] Par: "folders/Sprites/Player" at dir: "C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerBullet/spr_playerBullet.yy"
+[11-11-2026 13:50:20] Found Sprite: spr_playerBullet
+[11-11-2026 13:50:20] Checking layers
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerBullet/layers
+[11-11-2026 13:50:20] Checking d0180389-9bf1-4f12-8c4f-787de83a3d93.png
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerBullet/layers
+[11-11-2026 13:50:20] Checking d0180389-9bf1-4f12-8c4f-787de83a3d93
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerBullet/layers/d0180389-9bf1-4f12-8c4f-787de83a3d93
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerBullet/layers/d0180389-9bf1-4f12-8c4f-787de83a3d93
+[11-11-2026 13:50:20] Checking 13973465-c42a-4c0d-a22d-4d09573977d3.png
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerShooting
+[11-11-2026 13:50:20] Checking spr_playerShooting.yy
+[11-11-2026 13:50:20] Parsing C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerShooting/spr_playerShooting.yy
+[11-11-2026 13:50:20] Reading C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerShooting/spr_playerShooting.yy
+[11-11-2026 13:50:20] Par: "folders/Sprites/Player" at dir: "C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerShooting/spr_playerShooting.yy"
+[11-11-2026 13:50:20] Found Sprite: spr_playerShooting
+[11-11-2026 13:50:20] Checking layers
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerShooting/layers
+[11-11-2026 13:50:20] Checking ebf3e9ab-74b4-4a18-a488-f91c57dbdfbb.png
+[11-11-2026 13:50:20] Checking e22134aa-0bd5-4d8d-8538-d13792efa71f.png
+[11-11-2026 13:50:20] Checking d58fd49e-ea79-43cd-a8f5-3d6c30c88e82.png
+[11-11-2026 13:50:20] Checking b1f04732-2e4b-41fe-9d52-b8dad0d30493.png
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerShooting/layers
+[11-11-2026 13:50:20] Checking ebf3e9ab-74b4-4a18-a488-f91c57dbdfbb
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerShooting/layers/ebf3e9ab-74b4-4a18-a488-f91c57dbdfbb
+[11-11-2026 13:50:20] Checking e22134aa-0bd5-4d8d-8538-d13792efa71f
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerShooting/layers/e22134aa-0bd5-4d8d-8538-d13792efa71f
+[11-11-2026 13:50:20] Checking d58fd49e-ea79-43cd-a8f5-3d6c30c88e82
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerShooting/layers/d58fd49e-ea79-43cd-a8f5-3d6c30c88e82
+[11-11-2026 13:50:20] Checking b1f04732-2e4b-41fe-9d52-b8dad0d30493
+[11-11-2026 13:50:20] Directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerShooting/layers/b1f04732-2e4b-41fe-9d52-b8dad0d30493
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerShooting/layers/b1f04732-2e4b-41fe-9d52-b8dad0d30493
+[11-11-2026 13:50:20] Checking 815b3776-e8d6-4048-ab94-80075d25c1f2.png
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerShooting/layers/d58fd49e-ea79-43cd-a8f5-3d6c30c88e82
+[11-11-2026 13:50:20] Checking 815b3776-e8d6-4048-ab94-80075d25c1f2.png
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerShooting/layers/e22134aa-0bd5-4d8d-8538-d13792efa71f
+[11-11-2026 13:50:20] Checking 815b3776-e8d6-4048-ab94-80075d25c1f2.png
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/sprites/spr_playerShooting/layers/ebf3e9ab-74b4-4a18-a488-f91c57dbdfbb
+[11-11-2026 13:50:20] Checking 815b3776-e8d6-4048-ab94-80075d25c1f2.png
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/tilesets
+[11-11-2026 13:50:20] Current parent directory: C:/Users/dusti/OneDrive/Desktop/UNCC/ITCS-4230-Game2/TankGame/timelines
+[11-11-2026 13:50:20] Moving files to trash...
+[11-11-2026 13:50:20] Files yeeted successfully!
+[11-11-2026 13:50:20] Generating YYP...
+[11-11-2026 13:50:20] TankGame.yyp created successfully!
