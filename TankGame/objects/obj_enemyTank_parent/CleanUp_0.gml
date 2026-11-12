@@ -1,0 +1,1 @@
+path_delete(nav_path)
