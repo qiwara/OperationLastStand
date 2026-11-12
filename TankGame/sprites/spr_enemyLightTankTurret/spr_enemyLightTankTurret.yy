@@ -2,25 +2,26 @@
   "$GMSprite":"v2",
   "%Name":"spr_enemyLightTankTurret",
   "bboxMode":0,
-  "bbox_bottom":86,
-  "bbox_left":60,
-  "bbox_right":83,
-  "bbox_top":33,
+  "bbox_bottom":84,
+  "bbox_left":48,
+  "bbox_right":95,
+  "bbox_top":5,
   "collisionKind":1,
   "collisionTolerance":0,
   "DynamicTexturePage":false,
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"d401eca1-3c53-4324-bceb-b7fd935acb9a","name":"d401eca1-3c53-4324-bceb-b7fd935acb9a","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"d694352d-c416-4095-829a-7a265dea37e1","name":"d694352d-c416-4095-829a-7a265dea37e1","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"5606915d-4ec3-4759-9af3-4d19a75b5d44","name":"5606915d-4ec3-4759-9af3-4d19a75b5d44","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"352845c7-c82d-45f9-9d57-b826ddcd96c6","name":"352845c7-c82d-45f9-9d57-b826ddcd96c6","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"31b4ef80-110e-4eff-a3e9-c0d1ec749bf0","name":"31b4ef80-110e-4eff-a3e9-c0d1ec749bf0","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":144,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"5a4e0781-1dde-44ee-91d7-e4c0ffb465eb","blendMode":0,"displayName":"default","isLocked":false,"name":"5a4e0781-1dde-44ee-91d7-e4c0ffb465eb","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"f05067b3-62ce-4ff0-b347-22ebe0966e78","blendMode":0,"displayName":"default","isLocked":false,"name":"f05067b3-62ce-4ff0-b347-22ebe0966e78","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_enemyLightTankTurret",
   "nineSlice":{
@@ -69,7 +70,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":2.0,
+    "length":3.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -89,11 +90,14 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"d401eca1-3c53-4324-bceb-b7fd935acb9a","path":"sprites/spr_enemyLightTankTurret/spr_enemyLightTankTurret.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"d526881e-1109-4517-ad56-8ce71ec4913a","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"5606915d-4ec3-4759-9af3-4d19a75b5d44","path":"sprites/spr_enemyLightTankTurret/spr_enemyLightTankTurret.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"6b3df37c-d473-4f6d-b0ff-e0e387eeb55f","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"d694352d-c416-4095-829a-7a265dea37e1","path":"sprites/spr_enemyLightTankTurret/spr_enemyLightTankTurret.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"cb1f0fc8-e0f9-4072-a154-2643b444b5e0","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"352845c7-c82d-45f9-9d57-b826ddcd96c6","path":"sprites/spr_enemyLightTankTurret/spr_enemyLightTankTurret.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"dc64ad04-8988-4f68-9c30-60845e333a48","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"31b4ef80-110e-4eff-a3e9-c0d1ec749bf0","path":"sprites/spr_enemyLightTankTurret/spr_enemyLightTankTurret.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"68759143-9004-4a88-b08d-89fb21ca72aa","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

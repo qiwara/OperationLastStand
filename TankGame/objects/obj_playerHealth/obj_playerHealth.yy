@@ -8,8 +8,8 @@
   "name":"obj_playerHealth",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Player GUI",
+    "path":"folders/Objects/Player/Player GUI.yy",
   },
   "parentObjectId":null,
   "persistent":false,
