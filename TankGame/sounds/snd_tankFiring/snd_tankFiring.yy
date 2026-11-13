@@ -22,5 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"snd_tankFiring.mp3",
-  "volume":0.45,
+  "volume":0.12,
 }
