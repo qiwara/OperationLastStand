@@ -49,6 +49,8 @@
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"scr_enemy_tank_functions","path":"scripts/scr_enemy_tank_functions/scr_enemy_tank_functions.yy",},},
     {"id":{"name":"scr_take_damage","path":"scripts/scr_take_damage/scr_take_damage.yy",},},
+    {"id":{"name":"shorter_shot_distorted","path":"sounds/shorter_shot_distorted/shorter_shot_distorted.yy",},},
+    {"id":{"name":"shoter_shot","path":"sounds/shoter_shot/shoter_shot.yy",},},
     {"id":{"name":"snd_tankFiring","path":"sounds/snd_tankFiring/snd_tankFiring.yy",},},
     {"id":{"name":"spr_bulletPlaceholder","path":"sprites/spr_bulletPlaceholder/spr_bulletPlaceholder.yy",},},
     {"id":{"name":"spr_enemyBullet","path":"sprites/spr_enemyBullet/spr_enemyBullet.yy",},},
