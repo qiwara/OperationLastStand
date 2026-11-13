@@ -20,3 +20,11 @@ turret_angle = mouse_dir - 90
 
 speed = clamp(speed, minSpeed, maxSpeed);
 image_speed = (speed > 0) ? 0.35 : 0
+
+if (hp <= 0) {
+	instance_destroy();
+}
+
+if (keyboard_check(ord("Z"))) {
+	instance_destroy();
+}
