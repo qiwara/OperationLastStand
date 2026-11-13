@@ -10,7 +10,7 @@
   },
   "defaultScriptType":1,
   "Folders":[
-    {"$GMFolder":"","%Name":"Music","folderPath":"folders/Music.yy","name":"Music","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Sound Effects","folderPath":"folders/Sound Effects.yy","name":"Sound Effects","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Bullets","folderPath":"folders/Objects/Bullets.yy","name":"Bullets","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Controllers","folderPath":"folders/Objects/Controllers.yy","name":"Controllers","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -49,6 +49,9 @@
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"scr_enemy_tank_functions","path":"scripts/scr_enemy_tank_functions/scr_enemy_tank_functions.yy",},},
     {"id":{"name":"scr_take_damage","path":"scripts/scr_take_damage/scr_take_damage.yy",},},
+    {"id":{"name":"ability_select_click","path":"sounds/ability_select_click/ability_select_click.yy",},},
+    {"id":{"name":"enemy_explosion","path":"sounds/enemy_explosion/enemy_explosion.yy",},},
+    {"id":{"name":"player_death_explosion","path":"sounds/player_death_explosion/player_death_explosion.yy",},},
     {"id":{"name":"shorter_shot_distorted","path":"sounds/shorter_shot_distorted/shorter_shot_distorted.yy",},},
     {"id":{"name":"shoter_shot","path":"sounds/shoter_shot/shoter_shot.yy",},},
     {"id":{"name":"snd_tankFiring","path":"sounds/snd_tankFiring/snd_tankFiring.yy",},},

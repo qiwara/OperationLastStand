@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"shoter_shot",
   "parent":{
-    "name":"Music",
-    "path":"folders/Music.yy",
+    "name":"Sound Effects",
+    "path":"folders/Sound Effects.yy",
   },
   "preload":false,
   "resourceType":"GMSound",
