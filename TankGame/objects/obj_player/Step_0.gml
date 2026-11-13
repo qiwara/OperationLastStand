@@ -1,16 +1,16 @@
-if (keyboard_check(ord("W"))) {
+if (keyboard_check(ord("W")) or keyboard_check(vk_up)) {
 	speed += accelerationVar;
 }
-if (keyboard_check(ord("S"))) {
+if (keyboard_check(ord("S"))  or keyboard_check(vk_down)) {
 	speed -= accelerationVar;
 }
-if (keyboard_check(ord("A"))) {
+if (keyboard_check(ord("A"))  or keyboard_check(vk_left)) {
 	direction += turningSpeed;
 }
-if (keyboard_check(ord("D"))) {
+if (keyboard_check(ord("D"))  or keyboard_check(vk_right)) {
 	direction -= turningSpeed;
 }
-if (!keyboard_check(ord("S")) and !keyboard_check(ord("W"))) {
+if ((!keyboard_check(ord("S")) and !keyboard_check(vk_down)) and (!keyboard_check(ord("W")) and !keyboard_check(vk_up))) {
 	speed = 0;
 }
 
