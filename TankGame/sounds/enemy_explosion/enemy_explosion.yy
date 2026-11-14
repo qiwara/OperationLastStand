@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":3.6909523,
+  "duration":2.272154,
   "exportDir":"",
   "name":"enemy_explosion",
   "parent":{

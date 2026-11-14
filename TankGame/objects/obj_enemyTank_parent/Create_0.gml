@@ -17,3 +17,5 @@ nav_point = 0
 nav_timer = irandom(20)
 nav_repath_time = 30
 nav_reach = 16
+
+// Setting stats to variables

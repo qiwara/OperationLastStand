@@ -10,7 +10,9 @@
   ],
   "managed":true,
   "name":"obj_enemyLightTank",
-  "overriddenProperties":[],
+  "overriddenProperties":[
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_enemyTank_parent","path":"objects/obj_enemyTank_parent/obj_enemyTank_parent.yy",},"propertyId":{"name":"hp","path":"objects/obj_enemyTank_parent/obj_enemyTank_parent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"20",},
+  ],
   "parent":{
     "name":"Normal Enemies",
     "path":"folders/Objects/Normal Enemies.yy",

@@ -1,0 +1,1 @@
+audio_play_sound(enemy_explosion, 3, false)
