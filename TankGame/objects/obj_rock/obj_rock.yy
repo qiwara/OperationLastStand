@@ -1,9 +1,9 @@
 {
   "$GMObject":"",
-  "%Name":"obj_block",
+  "%Name":"obj_rock",
   "eventList":[],
   "managed":true,
-  "name":"obj_block",
+  "name":"obj_rock",
   "overriddenProperties":[],
   "parent":{
     "name":"Obstacles",
@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":true,
   "spriteId":{
-    "name":"spr_bulletPlaceholder",
-    "path":"sprites/spr_bulletPlaceholder/spr_bulletPlaceholder.yy",
+    "name":"spr_rock",
+    "path":"sprites/spr_rock/spr_rock.yy",
   },
   "spriteMaskId":null,
   "visible":true,

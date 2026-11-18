@@ -26,6 +26,7 @@
     {"$GMFolder":"","%Name":"Enemies","folderPath":"folders/Sprites/Enemies.yy","name":"Enemies","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Bomber","folderPath":"folders/Sprites/Enemies/Bomber.yy","name":"Bomber","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"LightTank","folderPath":"folders/Sprites/Enemies/LightTank.yy","name":"LightTank","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Sprites/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Player","folderPath":"folders/Sprites/Player.yy","name":"Player","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
   "ForcedPrefabProjectReferences":[
@@ -41,7 +42,6 @@
   "resources":[
     {"id":{"name":"fnt_pixel","path":"fonts/fnt_pixel/fnt_pixel.yy",},},
     {"id":{"name":"game_controller","path":"objects/game_controller/game_controller.yy",},},
-    {"id":{"name":"obj_block","path":"objects/obj_block/obj_block.yy",},},
     {"id":{"name":"obj_enemyBullet","path":"objects/obj_enemyBullet/obj_enemyBullet.yy",},},
     {"id":{"name":"obj_enemyLightTank","path":"objects/obj_enemyLightTank/obj_enemyLightTank.yy",},},
     {"id":{"name":"obj_enemyTank_parent","path":"objects/obj_enemyTank_parent/obj_enemyTank_parent.yy",},},
@@ -49,6 +49,7 @@
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"obj_playerBullet","path":"objects/obj_playerBullet/obj_playerBullet.yy",},},
     {"id":{"name":"obj_playerHealth","path":"objects/obj_playerHealth/obj_playerHealth.yy",},},
+    {"id":{"name":"obj_rock","path":"objects/obj_rock/obj_rock.yy",},},
     {"id":{"name":"obj_turret","path":"objects/obj_turret/obj_turret.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"scr_enemy_tank_functions","path":"scripts/scr_enemy_tank_functions/scr_enemy_tank_functions.yy",},},
@@ -68,6 +69,7 @@
     {"id":{"name":"spr_playerBullet","path":"sprites/spr_playerBullet/spr_playerBullet.yy",},},
     {"id":{"name":"spr_playerHealth","path":"sprites/spr_playerHealth/spr_playerHealth.yy",},},
     {"id":{"name":"spr_playerTurret","path":"sprites/spr_playerTurret/spr_playerTurret.yy",},},
+    {"id":{"name":"spr_rock","path":"sprites/spr_rock/spr_rock.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
