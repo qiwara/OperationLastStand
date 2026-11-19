@@ -1,9 +1,3 @@
-function scr_enemy_tank_functions(){
-	/*
-	General name of the script, does not have any functionality
-	*/
-}
-
 /*
     Tank Movement
         Moves the tank towards the set object.
@@ -118,7 +112,6 @@ function scr_tank_shoot(cooldown) {
     var bullet = instance_create_layer(spawn_x, spawn_y, "Instances", obj_enemyBullet)
     bullet.direction = bullet_dir
     bullet.image_angle = bullet_dir
-    bullet.speed = 6
     // Copy this tank's current damage into the projectile.
     bullet.damage = dmg
 
