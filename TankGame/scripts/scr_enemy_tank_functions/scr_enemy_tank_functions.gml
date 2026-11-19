@@ -119,6 +119,8 @@ function scr_tank_shoot(cooldown) {
     bullet.direction = bullet_dir
     bullet.image_angle = bullet_dir
     bullet.speed = 6
+    // Copy this tank's current damage into the projectile.
+    bullet.damage = dmg
 
     var snd = audio_play_sound_at(snd_tankFiring, x, y, 0, 100, 600, 1, false, 1)
     audio_sound_pitch(snd, random_range(0.9, 1.1))

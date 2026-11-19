@@ -14,6 +14,8 @@ if (player == true) {
 		// Shooting goes here.
 		bullet = instance_create_layer(x, y, "Instances", obj_playerBullet);
 		bullet.direction = shootingDirection;
+		// Copy the player's current damage into this projectile.
+		bullet.damage = obj_player.dmg;
 	}
 }
 /* else {	x = parent.x;
