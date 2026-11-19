@@ -1,1 +1,2 @@
-audio_play_sound(enemy_explosion, 3, false)
+// Reuse the parent tank's shared destruction sound.
+event_inherited()

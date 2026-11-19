@@ -1,3 +1,8 @@
+// Turret aiming and firing are combat actions, so pause them between phases.
+if (global.game_state != GameState.COMBAT) {
+	exit
+}
+
 if (player == true) {
 	x = obj_player.x;
 	y = obj_player.y;
@@ -9,6 +14,8 @@ if (player == true) {
 		// Shooting goes here.
 		bullet = instance_create_layer(x, y, "Instances", obj_playerBullet);
 		bullet.direction = shootingDirection;
+		// Copy the player's current damage into this projectile.
+		bullet.damage = obj_player.dmg;
 	}
 }
 /* else {	x = parent.x;

@@ -1,3 +1,25 @@
+// Shared enemy lifecycle and movement behavior belongs to the parent.
+if (hp <= 0) {
+    instance_destroy()
+    exit
+}
+
+// Freeze built-in motion and sprite animation between combat phases.
+if (global.game_state != GameState.COMBAT) {
+    speed = 0
+    image_speed = 0
+    exit
+}
+
+// All enemies slow down when there is no player target.
+if (!instance_exists(obj_player)) {
+    speed = max(speed - 0.5, 0)
+}
+
+// Use the shared movement animation rule after child AI updates speed.
+image_speed = (speed > 0) ? 0.35 : 0
+
+// Shared turret firing animation timer.
 if (turret_timer > 0) {
     turret_timer -= 1
 

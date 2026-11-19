@@ -8,7 +8,10 @@
   ],
   "managed":true,
   "name":"obj_enemyBullet",
-  "overriddenProperties":[],
+  "overriddenProperties":[
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_playerBullet","path":"objects/obj_playerBullet/obj_playerBullet.yy",},"propertyId":{"name":"bulletSpeed","path":"objects/obj_playerBullet/obj_playerBullet.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"5",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_playerBullet","path":"objects/obj_playerBullet/obj_playerBullet.yy",},"propertyId":{"name":"damage","path":"objects/obj_playerBullet/obj_playerBullet.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"20",},
+  ],
   "parent":{
     "name":"Bullets",
     "path":"folders/Objects/Bullets.yy",
