@@ -2,6 +2,9 @@
 audio_falloff_set_model(audio_falloff_linear_distance)
 audio_channel_num(8)
 
+// A new room run always begins in combat. The GameState enum is declared in
+// scr_game_state and is shared by the controller and gameplay objects.
+global.game_state = GameState.COMBAT
 
 // AI Navigation
 global.nav_cell = 152

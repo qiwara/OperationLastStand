@@ -1,3 +1,11 @@
+// Enemy decisions, navigation, and firing are disabled in non-combat phases.
+if (global.game_state != GameState.COMBAT) {
+    // Clear built-in motion so the tank stops after combat ends.
+    speed = 0
+    image_speed = 0
+    exit
+}
+
 event_inherited()
 if (instance_exists(obj_player)) {
     scr_tank_movement(obj_player, .5, 1.5, 250)

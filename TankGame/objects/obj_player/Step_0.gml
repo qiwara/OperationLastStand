@@ -1,3 +1,12 @@
+// Player input and movement only run during combat. This also keeps the tank
+// from moving behind the workshop or game-over overlay.
+if (global.game_state != GameState.COMBAT) {
+    // Clear GameMaker's built-in motion as well as skipping player input.
+    speed = 0
+    image_speed = 0
+    exit
+}
+
 if (keyboard_check(ord("W")) or keyboard_check(vk_up)) {
 	speed += accelerationVar;
 }

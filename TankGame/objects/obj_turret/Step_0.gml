@@ -1,3 +1,8 @@
+// Turret aiming and firing are combat actions, so pause them between phases.
+if (global.game_state != GameState.COMBAT) {
+	exit
+}
+
 if (player == true) {
 	x = obj_player.x;
 	y = obj_player.y;
