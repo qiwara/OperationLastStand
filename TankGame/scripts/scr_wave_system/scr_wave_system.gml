@@ -124,7 +124,7 @@ function scr_wave_spawn_enemy() {
         }
 
         var spawn_is_clear = collision_circle(
-            spawn_x, spawn_y, 28, obj_rock, true, true
+            spawn_x, spawn_y, 28, obj_trap, true, true
         ) == noone
         spawn_is_clear = spawn_is_clear and collision_circle(
             spawn_x, spawn_y, 64, obj_enemyTank_parent, true, true

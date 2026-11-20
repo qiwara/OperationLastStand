@@ -9,7 +9,7 @@ global.game_state = GameState.COMBAT
 // AI Navigation
 global.nav_cell = 152
 global.nav_grid = mp_grid_create(0, 0, room_width div global.nav_cell, room_height div global.nav_cell, global.nav_cell, global.nav_cell)
-mp_grid_add_instances(global.nav_grid, obj_rock, true)
+mp_grid_add_instances(global.nav_grid, obj_trap, true)
 
 // Start the first wave after navigation data is ready.
 scr_wave_start(1)

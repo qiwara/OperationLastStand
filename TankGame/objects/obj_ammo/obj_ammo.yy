@@ -1,9 +1,9 @@
 {
   "$GMObject":"",
-  "%Name":"obj_rock",
+  "%Name":"obj_ammo",
   "eventList":[],
   "managed":true,
-  "name":"obj_rock",
+  "name":"obj_ammo",
   "overriddenProperties":[],
   "parent":{
     "name":"Obstacles",
@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":true,
   "spriteId":{
-    "name":"spr_rock",
-    "path":"sprites/spr_rock/spr_rock.yy",
+    "name":"spr_ammo",
+    "path":"sprites/spr_ammo/spr_ammo.yy",
   },
   "spriteMaskId":null,
   "visible":true,

@@ -15,7 +15,7 @@ function scr_tank_movement(target, turn_speed, max_spd, stop_distance) {
     }
 
     var dist = point_distance(x, y, target.x, target.y)
-    var has_sight = !collision_line(x, y, target.x, target.y, obj_rock, false, true)
+    var has_sight = !collision_line(x, y, target.x, target.y, obj_trap, false, true)
     var aim_x = target.x
     var aim_y = target.y
 
