@@ -1,7 +1,19 @@
 
 // Spawn Direction & Push off from other tanks amount
 push_amount = 2
-direction = 90
+
+if (x < 200) {
+	direction = 0;
+}
+else if (x > 1700) {
+	direction = 180;
+}
+else if (y < 200) {
+	direction = 270;
+}
+else {
+	direction = 90;
+}
 
 // Cannon Handling
 shootingCooldown = false
