@@ -8,6 +8,7 @@ if (hp <= 0) {
 if (global.game_state != GameState.COMBAT) {
     speed = 0
     image_speed = 0
+    scr_keep_tank_in_room(id)
     exit
 }
 
@@ -31,3 +32,6 @@ if (turret_timer > 0) {
         turret_frame = turret_rest_frame
     }
 }
+
+// Child AI has set speed and direction; prevent its next move leaving the room.
+scr_keep_tank_in_room(id)

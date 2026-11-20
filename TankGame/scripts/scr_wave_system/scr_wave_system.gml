@@ -110,16 +110,17 @@ function scr_wave_spawn_enemy() {
     var spawn_x = 0
     var spawn_y = 0
     var spawn_found = false
+    var spawn_margin = sprite_get_width(spr_enemyLightTank) / 2 + 8
 
     for (var attempt = 0; attempt < 40; attempt++) {
         var spawn_side = irandom(3)
 
         if (spawn_side < 2) {
-            spawn_x = choose(48, room_width - 48)
-            spawn_y = random_range(48, room_height - 48)
+            spawn_x = choose(spawn_margin, room_width - spawn_margin)
+            spawn_y = random_range(spawn_margin, room_height - spawn_margin)
         } else {
-            spawn_x = random_range(48, room_width - 48)
-            spawn_y = choose(48, room_height - 48)
+            spawn_x = random_range(spawn_margin, room_width - spawn_margin)
+            spawn_y = choose(spawn_margin, room_height - spawn_margin)
         }
 
         var spawn_is_clear = collision_circle(

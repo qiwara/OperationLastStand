@@ -4,6 +4,7 @@ if (global.game_state != GameState.COMBAT) {
     // Clear GameMaker's built-in motion as well as skipping player input.
     speed = 0
     image_speed = 0
+    scr_keep_tank_in_room(id)
     exit
 }
 
@@ -29,6 +30,7 @@ turret_angle = mouse_dir - 90
 
 speed = clamp(speed, minSpeed, maxSpeed);
 image_speed = (speed > 0) ? 0.35 : 0
+scr_keep_tank_in_room(id)
 
 if (hp <= 0) {
 	instance_destroy();
