@@ -22,6 +22,7 @@ You will need to fend off waves of enemies, each with their own combat tactics. 
 * Turret Direction - Mouse
 * Shoot - ```LMB```
 * Restart after game ends - ```R```
+* Start the next wave from the workshop - ```Enter``` or ```Space```
 
 ## Game Walkthrough
 * Game Mechanics
@@ -29,6 +30,8 @@ You will need to fend off waves of enemies, each with their own combat tactics. 
   * Twin Stick Controls: Control movement with your keyboard and tank attacks with the mouse
   * Avoid bullets: Turn in place to control the direction you want to go, and then move forward or backwards
   * Defeat Enemies: Use your cannon to shoot at enemies to secure your safety
+  * Survive Waves: Enemies spawn in groups from the edges of the arena. The active enemy count is capped, and each cleared wave adds more enemies.
+  * Continue: Once every enemy in a wave is defeated, press ```Enter``` or ```Space``` on the workshop screen to begin the next wave. Press ```R``` there to restart the run.
 
 ## Cheat Codes
 Note: Cheats are for testing purposes
