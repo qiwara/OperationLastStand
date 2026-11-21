@@ -31,3 +31,5 @@ nav_repath_time = 30
 nav_reach = 16
 
 // Setting stats to variables
+// EMP abilities set this timer; zero means the enemy can act normally.
+emp_stun_timer = 0

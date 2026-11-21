@@ -1,6 +1,10 @@
-/// @function scr_keep_tank_in_room(_tank)
-/// @description Keeps a tank inside the room and blocks movement through edges.
-/// @param {Id.Instance} _tank The tank instance to constrain.
+/*
+	Keep Tank in Room
+		Keeps a tank inside the room and blocks movement through edges.
+		
+	Args:
+		@_tank: The tank instance to constrain.
+*/
 function scr_keep_tank_in_room(_tank) {
     var sprite_half_width = sprite_get_width(_tank.sprite_index)
         * abs(_tank.image_xscale) / 4
