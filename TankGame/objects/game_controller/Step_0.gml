@@ -26,14 +26,52 @@ switch (global.game_state) {
             }
         } else if (instance_number(obj_enemyTank_parent) == 0) {
             global.game_state = GameState.WORKSHOP
+            // Present a fresh set of blueprints only after the wave is cleared.
+            scr_workshop_roll_options()
         }
         break
 
     case GameState.WORKSHOP:
-        // The shop is still a placeholder; Enter begins the next wave.
-        // Restart remains available for quick prototype testing.
+        // The first key selects a blueprint; if full, a second key selects its
+        // replacement slot. The wave cannot continue until the choice is made.
+        if (keyboard_check_pressed(ord("1"))
+            or keyboard_check_pressed(ord("2"))
+            or keyboard_check_pressed(ord("3"))) {
+            var choice = 0
+
+            if (keyboard_check_pressed(ord("2"))) {
+                choice = 1
+            } else if (keyboard_check_pressed(ord("3"))) {
+                choice = 2
+            }
+
+            if (!global.workshop_needs_slot) {
+                // Fill open slots automatically to reduce unnecessary prompts.
+                var empty_slot = scr_ability_first_empty(obj_player)
+
+                if (empty_slot >= 0) {
+                    scr_ability_equip(obj_player, empty_slot + 1,
+                        global.workshop_options[choice].id)
+                    global.workshop_options = []
+                } else {
+                    // Keep the selected blueprint while asking which slot to replace.
+                    global.workshop_pending_choice = choice
+                    global.workshop_needs_slot = true
+                }
+            } else {
+                // Replace the chosen slot; equipping recalculates passive effects.
+                var selected_ability = global.workshop_options[
+                    global.workshop_pending_choice
+                ]
+                scr_ability_equip(obj_player, choice + 1, selected_ability.id)
+                global.workshop_needs_slot = false
+                global.workshop_options = []
+            }
+        }
+
         if (keyboard_check_pressed(vk_enter)
-            or keyboard_check_pressed(vk_space)) {
+            and array_length(global.workshop_options) == 0) {
+            // Only an installed blueprint allows the next wave to start.
             scr_wave_start(global.wave_number + 1)
         }
 

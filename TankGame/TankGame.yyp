@@ -37,7 +37,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.16",
+    "IDEVersion":"2026.1.0.27",
   },
   "name":"TankGame",
   "resources":[
@@ -56,6 +56,7 @@
     {"id":{"name":"obj_trap","path":"objects/obj_trap/obj_trap.yy",},},
     {"id":{"name":"obj_turret","path":"objects/obj_turret/obj_turret.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"scr_ability_system","path":"scripts/scr_ability_system/scr_ability_system.yy",},},
     {"id":{"name":"scr_enemy_tank_functions","path":"scripts/scr_enemy_tank_functions/scr_enemy_tank_functions.yy",},},
     {"id":{"name":"scr_game_state","path":"scripts/scr_game_state/scr_game_state.yy",},},
     {"id":{"name":"scr_room_bounds","path":"scripts/scr_room_bounds/scr_room_bounds.yy",},},

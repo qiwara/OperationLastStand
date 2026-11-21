@@ -13,3 +13,8 @@ mp_grid_add_instances(global.nav_grid, obj_trap, true)
 
 // Start the first wave after navigation data is ready.
 scr_wave_start(1)
+
+global.workshop_options = []
+global.workshop_needs_slot = false
+// Prepare the workshop state before the first wave can be cleared.
+scr_workshop_roll_options()

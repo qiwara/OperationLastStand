@@ -12,6 +12,15 @@ if (global.game_state != GameState.COMBAT) {
     exit
 }
 
+if (emp_stun_timer > 0) {
+    // Stop movement and animation while stunned, then resume after the timer.
+    emp_stun_timer -= 1
+    speed = 0
+    image_speed = 0
+    scr_keep_tank_in_room(id)
+    exit
+}
+
 // All enemies slow down when there is no player target.
 if (!instance_exists(obj_player)) {
     speed = max(speed - 0.5, 0)

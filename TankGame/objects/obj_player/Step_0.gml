@@ -8,6 +8,9 @@ if (global.game_state != GameState.COMBAT) {
     exit
 }
 
+// Tick ability cooldowns and read active ability keybinds during combat only.
+scr_ability_update(id)
+
 if (keyboard_check(ord("W")) or keyboard_check(vk_up)) {
 	speed += accelerationVar;
 }
