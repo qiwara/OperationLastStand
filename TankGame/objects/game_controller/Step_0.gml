@@ -3,6 +3,44 @@ if (instance_exists(obj_player)) {
     audio_listener_position(obj_player.x, obj_player.y, 0)
 }
 
+// Keep testing cheats together in the controller instead of player input.
+if (keyboard_check(vk_alt)) {
+    if (keyboard_check_pressed(ord("1"))
+        and (global.game_state == GameState.COMBAT
+            or global.game_state == GameState.WORKSHOP)) {
+        // Discard the current wave and start the following wave.
+        with (obj_enemyTank_parent) {
+            instance_destroy()
+        }
+
+        with (obj_enemyBullet) {
+            instance_destroy()
+        }
+
+        with (obj_playerBullet) {
+            instance_destroy()
+        }
+
+        scr_wave_start(global.wave_number + 1)
+    }
+
+    if (keyboard_check_pressed(ord("2"))
+        and global.game_state == GameState.COMBAT
+        and instance_exists(obj_player)) {
+        // Restore the player to full health.
+        obj_player.hp = obj_player.maxHp
+    }
+
+    if (keyboard_check_pressed(ord("3"))
+        and global.game_state == GameState.COMBAT
+        and instance_exists(obj_player)) {
+        // Remove the player to trigger the game-over state.
+        with (obj_player) {
+            instance_destroy()
+        }
+    }
+}
+
 // State transitions happen here so each phase has one clear entry condition.
 switch (global.game_state) {
     case GameState.COMBAT:
@@ -26,6 +64,11 @@ switch (global.game_state) {
             }
         } else if (instance_number(obj_enemyTank_parent) == 0) {
             global.game_state = GameState.WORKSHOP
+            // Clear shots when combat ends so none linger in the workshop.
+            with (obj_enemyBullet) {
+                instance_destroy()
+            }
+
             // Present a fresh set of blueprints only after the wave is cleared.
             scr_workshop_roll_options()
         }

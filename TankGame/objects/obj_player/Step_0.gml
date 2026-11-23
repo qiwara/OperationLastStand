@@ -38,7 +38,3 @@ scr_keep_tank_in_room(id)
 if (hp <= 0) {
 	instance_destroy();
 }
-
-if (keyboard_check(ord("Z"))) {
-	instance_destroy();
-}

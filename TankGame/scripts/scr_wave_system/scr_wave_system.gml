@@ -7,6 +7,11 @@
 	
 */
 function scr_wave_start(_wave_number) {
+    // Do not carry enemy shots into a new wave if this is called directly.
+    with (obj_enemyBullet) {
+        instance_destroy()
+    }
+
     global.wave_number = _wave_number
     global.wave_config = scr_wave_get_config(_wave_number)
     global.wave_enemy_total = global.wave_config.enemy_total
@@ -62,13 +67,19 @@ function scr_wave_get_config(_wave_number) {
             if (_wave_number mod 5 == 0) {
                 // Boss waves contain Dreadnoughts only.
                 enemy_counts = [{object: obj_bossDreadnought, count: 1}]
+            } else if (_wave_number mod 2 == 0) {
+                // Even waves reuse the default composition.
+                enemy_counts = [
+                    {object: obj_enemyLightTank, count: 4},
+                    {object: obj_enemyCruiser, count: 4},
+                    {object: obj_minesweeper, count: 3},
+                ]
             } else {
-                // Regular waves reuse the default composition indefinitely.
+                // Odd waves reuse a different composition.
                 enemy_counts = [
                     {object: obj_enemyLightTank, count: 5},
                     {object: obj_enemyCruiser, count: 2},
-                    {object: obj_minesweeper, count: 2},
-                    {object: obj_enemyHeavyTank, count: 1}
+                    {object: obj_enemyHeavyTank, count: 2}
                 ]
             }
             break

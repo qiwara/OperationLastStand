@@ -37,7 +37,9 @@ You will need to fend off waves of enemies, each with their own combat tactics. 
 
 ## Cheat Codes
 Note: Cheats are for testing purposes
-* Instant loss (to test end state) - ```Z```
+* Skip the current wave and start the next - ```Alt + 1```
+* Restore player to full health - ```Alt + 2```
+* Instant loss (to test end state) - ```Alt + 3```
   
 ## Licensing Information
 ### Sprites & Art:
@@ -56,22 +58,3 @@ Note: Cheats are for testing purposes
 
 ## Acknowledgments
 * Created for ITCS-4230 at UNCC Fall 2026
-
-# Ability system
-
-Player abilities are defined in `TankGame/scripts/scr_ability_system/`.
-Add new blueprints to `scr_ability_catalog()` with a stable `id`, `name`,
-`type`, `cooldown`, `description`, and an `effect`. Add active behavior to
-`scr_ability_activate_slot()` or passive behavior to
-`scr_ability_rebuild_passives()`.
-
-Players have three fixed slots. After each cleared wave the workshop offers
-three distinct catalog entries. Press 1, 2, or 3 to equip a blueprint. Once all
-slots are full, choose a blueprint and then press 1, 2, or 3 again to choose
-which slot to overwrite. Active slots use Q, E, and Space respectively. Their
-cooldowns are shown in the combat HUD.
-
-Current examples are Ram Dash and EMP (active), plus Heavy Bullets and
-Reinforced Tracks (passive). Ability definitions are data records, while the
-small effect handlers keep each new ability from requiring changes to the
-player's slot or cooldown data structure.
