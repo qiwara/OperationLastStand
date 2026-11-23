@@ -11,8 +11,8 @@
   "name":"obj_minesweeper",
   "overriddenProperties":[],
   "parent":{
-    "name":"Special Enemies",
-    "path":"folders/Objects/Special Enemies.yy",
+    "name":"Enemies",
+    "path":"folders/Objects/Enemies.yy",
   },
   "parentObjectId":{
     "name":"obj_enemyTank_parent",

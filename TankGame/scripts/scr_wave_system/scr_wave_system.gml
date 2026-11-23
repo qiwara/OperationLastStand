@@ -36,29 +36,40 @@ function scr_wave_get_config(_wave_number) {
     switch (_wave_number) {
         case 1:
             enemy_counts = [
-                {object: obj_enemyLightTank, count: 3},
+                {object: obj_enemyLightTank, count: 2},
                 {object: obj_minesweeper, count: 1}
             ]
             break
 
         case 2:
             enemy_counts = [
-                {object: obj_enemyLightTank, count: 4},
-                {object: obj_minesweeper, count: 2}
+                {object: obj_enemyLightTank, count: 3},
+                {object: obj_enemyCruiser, count: 1}
             ]
             break
 
         case 3:
+		case 4:
+            enemy_counts = [
+                {object: obj_enemyLightTank, count: 3},
+				{object: obj_enemyCruiser, count: 1},
+                {object: obj_minesweeper, count: 1}
+            ]
+            break
+			
+		case 5:
             enemy_counts = [
                 {object: obj_enemyLightTank, count: 5},
-                {object: obj_minesweeper, count: 2}
+				{object: obj_bossDreadnought, count: 1},
+                {object: obj_minesweeper, count: 1}
             ]
             break
 
         default:
             enemy_counts = [
-                {object: obj_enemyLightTank, count: 6},
-                {object: obj_minesweeper, count: 3}
+                {object: obj_enemyLightTank, count: 5},
+				{object: obj_enemyCruiser, count: 2},
+                {object: obj_minesweeper, count: 2}
             ]
             break
     }
