@@ -45,8 +45,8 @@
   },
   "origin":4,
   "parent":{
-    "name":"LightTank",
-    "path":"folders/Sprites/Enemies/LightTank.yy",
+    "name":"Light Tank",
+    "path":"folders/Sprites/Enemies/Light Tank.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

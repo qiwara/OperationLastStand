@@ -26,8 +26,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Bomber",
-    "path":"folders/Sprites/Enemies/Bomber.yy",
+    "name":"Minesweeper",
+    "path":"folders/Sprites/Enemies/Minesweeper.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
