@@ -205,9 +205,9 @@ function scr_ability_activate_slot(_player, _slot) {
 
             // Damage every enemy crossed by the dash, not just the first one.
             for (var enemy_index = 0;
-                enemy_index < instance_number(obj_enemyTank_parent);
+                enemy_index < instance_number(obj_enemy_parent);
                 enemy_index++) {
-                var enemy = instance_find(obj_enemyTank_parent, enemy_index)
+                var enemy = instance_find(obj_enemy_parent, enemy_index)
 
                 if (collision_line(dash_start_x, dash_start_y,
                     destination_x, destination_y, enemy, true, true)) {
@@ -222,7 +222,7 @@ function scr_ability_activate_slot(_player, _slot) {
 
         case "emp":
             // The shared enemy parent pauses each affected tank for five seconds.
-            with (obj_enemyTank_parent) {
+            with (obj_enemy_parent) {
                 emp_stun_timer = room_speed * 5
             }
             succeeded = true

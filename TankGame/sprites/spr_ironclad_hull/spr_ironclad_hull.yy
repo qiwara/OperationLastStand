@@ -1,6 +1,6 @@
 {
   "$GMSprite":"v2",
-  "%Name":"spr_heavytank_hull",
+  "%Name":"spr_ironclad_hull",
   "bboxMode":0,
   "bbox_bottom":110,
   "bbox_left":27,
@@ -23,19 +23,19 @@
   "layers":[
     {"$GMImageLayer":"","%Name":"b977b15a-80cc-4609-bf51-4825c0e1f3dd","blendMode":0,"displayName":"default","isLocked":false,"name":"b977b15a-80cc-4609-bf51-4825c0e1f3dd","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
-  "name":"spr_heavytank_hull",
+  "name":"spr_ironclad_hull",
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Heavy Tank",
-    "path":"folders/Sprites/Enemies/Heavy Tank.yy",
+    "name":"Ironclad",
+    "path":"folders/Sprites/Enemies/Ironclad.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"v1",
-    "%Name":"spr_heavytank_hull",
+    "%Name":"spr_ironclad_hull",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -59,7 +59,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"spr_heavytank_hull",
+    "name":"spr_ironclad_hull",
     "playback":1,
     "playbackSpeed":30.0,
     "playbackSpeedType":0,
@@ -71,13 +71,13 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7a30b9bf-d892-45ba-bbe8-30515905af69","path":"sprites/spr_heavytank_hull/spr_heavytank_hull.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7a30b9bf-d892-45ba-bbe8-30515905af69","path":"sprites/spr_ironclad_hull/spr_ironclad_hull.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"c53a38f6-70ad-48d0-b183-2d0e5cf11974","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"92204203-d1a5-4446-9dd6-0b0e7e320e63","path":"sprites/spr_heavytank_hull/spr_heavytank_hull.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"92204203-d1a5-4446-9dd6-0b0e7e320e63","path":"sprites/spr_ironclad_hull/spr_ironclad_hull.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"5f774d17-e4a1-491a-b634-7355ab7445f1","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"2930de03-6829-48fe-aa6e-1a3c13071872","path":"sprites/spr_heavytank_hull/spr_heavytank_hull.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"2930de03-6829-48fe-aa6e-1a3c13071872","path":"sprites/spr_ironclad_hull/spr_ironclad_hull.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"6d2d3284-0532-44c9-b713-e2eaea1e6b89","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],

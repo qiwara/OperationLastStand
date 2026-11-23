@@ -40,25 +40,25 @@ function scr_wave_get_config(_wave_number) {
     switch (_wave_number) {
         case 1:
             enemy_counts = [
-                {object: obj_enemyLightTank, count: 4}
+                {object: obj_patroller, count: 4}
             ]
             break
 
         case 2:
-            enemy_counts = [{object: obj_enemyLightTank, count: 5}]
+            enemy_counts = [{object: obj_patroller, count: 5}]
             break
 
         case 3:
             enemy_counts = [
-                {object: obj_enemyLightTank, count: 4},
-                {object: obj_enemyCruiser, count: 2}
+                {object: obj_patroller, count: 4},
+                {object: obj_cruiser, count: 2}
             ]
             break
 
         case 4:
             enemy_counts = [
-                {object: obj_enemyLightTank, count: 4},
-                {object: obj_enemyCruiser, count: 2},
+                {object: obj_patroller, count: 4},
+                {object: obj_cruiser, count: 2},
                 {object: obj_minesweeper, count: 2}
             ]
             break
@@ -66,20 +66,20 @@ function scr_wave_get_config(_wave_number) {
         default:
             if (_wave_number mod 5 == 0) {
                 // Boss waves contain Dreadnoughts only.
-                enemy_counts = [{object: obj_bossDreadnought, count: 1}]
+                enemy_counts = [{object: obj_dreadnought, count: 1}]
             } else if (_wave_number mod 2 == 0) {
                 // Even waves reuse the default composition.
                 enemy_counts = [
-                    {object: obj_enemyLightTank, count: 4},
-                    {object: obj_enemyCruiser, count: 4},
+                    {object: obj_patroller, count: 4},
+                    {object: obj_cruiser, count: 4},
                     {object: obj_minesweeper, count: 3},
                 ]
             } else {
                 // Odd waves reuse a different composition.
                 enemy_counts = [
-                    {object: obj_enemyLightTank, count: 5},
-                    {object: obj_enemyCruiser, count: 2},
-                    {object: obj_enemyHeavyTank, count: 2}
+                    {object: obj_patroller, count: 5},
+                    {object: obj_cruiser, count: 2},
+                    {object: obj_ironclad, count: 2}
                 ]
             }
             break
@@ -132,7 +132,7 @@ function scr_wave_spawn_enemy() {
     var spawn_x = 0
     var spawn_y = 0
     var spawn_found = false
-    var spawn_margin = sprite_get_width(spr_enemyLightTank) / 2 + 8
+    var spawn_margin = sprite_get_width(spr_patroller_hull) / 2 + 8
 
     for (var attempt = 0; attempt < 40; attempt++) {
         var spawn_side = irandom(3)
@@ -149,7 +149,7 @@ function scr_wave_spawn_enemy() {
             spawn_x, spawn_y, 28, obj_trap, true, true
         ) == noone
         spawn_is_clear = spawn_is_clear and collision_circle(
-            spawn_x, spawn_y, 64, obj_enemyTank_parent, true, true
+            spawn_x, spawn_y, 64, obj_enemy_parent, true, true
         ) == noone
 
         if (spawn_is_clear and instance_exists(obj_player)) {

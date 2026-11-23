@@ -15,7 +15,7 @@ draw_set_alpha(1)
 if (global.game_state == GameState.COMBAT) {
     // Keep wave status at the top center of the screen.
     var enemies_remaining = global.wave_enemy_total
-        - global.wave_spawned + instance_number(obj_enemyTank_parent)
+        - global.wave_spawned + instance_number(obj_enemy_parent)
     draw_text_transformed(center_x, screen_margin,
         "WAVE " + string(global.wave_number), ui_scale, ui_scale, 0)
     draw_text_transformed(center_x, screen_margin + 42 * ui_scale,

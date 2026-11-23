@@ -9,7 +9,7 @@ if (keyboard_check(vk_alt)) {
         and (global.game_state == GameState.COMBAT
             or global.game_state == GameState.WORKSHOP)) {
         // Discard the current wave and start the following wave.
-        with (obj_enemyTank_parent) {
+        with (obj_enemy_parent) {
             instance_destroy()
         }
 
@@ -53,7 +53,7 @@ switch (global.game_state) {
             }
 
             if (global.wave_spawn_timer <= 0
-                and instance_number(obj_enemyTank_parent)
+                and instance_number(obj_enemy_parent)
                     < global.wave_active_limit) {
                 if (scr_wave_spawn_enemy()) {
                     global.wave_spawn_timer = global.wave_spawn_interval
@@ -62,7 +62,7 @@ switch (global.game_state) {
                     global.wave_spawn_timer = max(1, room_speed div 4)
                 }
             }
-        } else if (instance_number(obj_enemyTank_parent) == 0) {
+        } else if (instance_number(obj_enemy_parent) == 0) {
             global.game_state = GameState.WORKSHOP
             // Clear shots when combat ends so none linger in the workshop.
             with (obj_enemyBullet) {
