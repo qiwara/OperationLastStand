@@ -7,5 +7,5 @@ if (global.game_state == GameState.COMBAT
     scr_tank_movement(obj_player, .5, 100, 0)
 }
 
-speed = clamp(speed, minSpeed, maxspeed);
+speed = clamp(speed, minSpeed, maxSpeed);
 event_inherited()

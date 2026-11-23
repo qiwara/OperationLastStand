@@ -29,52 +29,52 @@ function scr_wave_start(_wave_number) {
         @_wave_number: The wave being configured
 */
 function scr_wave_get_config(_wave_number) {
-    // Set each wave's exact enemy counts here. Waves without a case use the
-    // default composition; add a case when a later wave needs different counts.
+    // Waves 1-4 introduce enemies in small groups before the first boss.
     var enemy_counts = []
 
     switch (_wave_number) {
         case 1:
             enemy_counts = [
-                {object: obj_enemyLightTank, count: 2},
-                {object: obj_minesweeper, count: 1}
+                {object: obj_enemyLightTank, count: 4}
             ]
             break
 
         case 2:
-            enemy_counts = [
-                {object: obj_enemyLightTank, count: 3},
-                {object: obj_enemyCruiser, count: 1}
-            ]
+            enemy_counts = [{object: obj_enemyLightTank, count: 5}]
             break
 
         case 3:
-		case 4:
             enemy_counts = [
-                {object: obj_enemyLightTank, count: 3},
-				{object: obj_enemyCruiser, count: 1},
-                {object: obj_minesweeper, count: 1}
+                {object: obj_enemyLightTank, count: 4},
+                {object: obj_enemyCruiser, count: 2}
             ]
             break
-			
-		case 5:
+
+        case 4:
             enemy_counts = [
-                {object: obj_enemyLightTank, count: 5},
-				{object: obj_bossDreadnought, count: 1},
-                {object: obj_minesweeper, count: 1}
+                {object: obj_enemyLightTank, count: 4},
+                {object: obj_enemyCruiser, count: 2},
+                {object: obj_minesweeper, count: 2}
             ]
             break
 
         default:
-            enemy_counts = [
-                {object: obj_enemyLightTank, count: 5},
-				{object: obj_enemyCruiser, count: 2},
-                {object: obj_minesweeper, count: 2}
-            ]
+            if (_wave_number mod 5 == 0) {
+                // Boss waves contain Dreadnoughts only.
+                enemy_counts = [{object: obj_bossDreadnought, count: 1}]
+            } else {
+                // Regular waves reuse the default composition indefinitely.
+                enemy_counts = [
+                    {object: obj_enemyLightTank, count: 5},
+                    {object: obj_enemyCruiser, count: 2},
+                    {object: obj_minesweeper, count: 2},
+                    {object: obj_enemyHeavyTank, count: 1}
+                ]
+            }
             break
     }
 
-    // The wave total is the sum of its manually configured counts, capped at 10.
+    // Keep configured wave totals within the existing 10-enemy queue limit.
     var enemy_total = 0
 
     for (var enemy_index = 0;

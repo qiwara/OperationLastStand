@@ -12,6 +12,7 @@
   "overriddenProperties":[
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_enemyTank_parent","path":"objects/obj_enemyTank_parent/obj_enemyTank_parent.yy",},"propertyId":{"name":"minSpeed","path":"objects/obj_enemyTank_parent/obj_enemyTank_parent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"-6",},
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_enemyTank_parent","path":"objects/obj_enemyTank_parent/obj_enemyTank_parent.yy",},"propertyId":{"name":"maxSpeed","path":"objects/obj_enemyTank_parent/obj_enemyTank_parent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"6",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_enemyTank_parent","path":"objects/obj_enemyTank_parent/obj_enemyTank_parent.yy",},"propertyId":{"name":"scrapValue","path":"objects/obj_enemyTank_parent/obj_enemyTank_parent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"2",},
   ],
   "parent":{
     "name":"Enemies",
