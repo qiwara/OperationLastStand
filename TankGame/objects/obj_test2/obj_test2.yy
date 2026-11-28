@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_heavybullet",
-    "path":"sprites/spr_heavybullet/spr_heavybullet.yy",
+    "name":"spr_workshop",
+    "path":"sprites/spr_workshop/spr_workshop.yy",
   },
   "spriteMaskId":null,
   "visible":true,

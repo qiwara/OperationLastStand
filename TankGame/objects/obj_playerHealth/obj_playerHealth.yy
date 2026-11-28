@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_playerHealth",
-    "path":"sprites/spr_playerHealth/spr_playerHealth.yy",
+    "name":"spr_health",
+    "path":"sprites/spr_health/spr_health.yy",
   },
   "spriteMaskId":null,
   "visible":true,

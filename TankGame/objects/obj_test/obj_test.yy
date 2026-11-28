@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_reinforcedtracks",
-    "path":"sprites/spr_reinforcedtracks/spr_reinforcedtracks.yy",
+    "name":"spr_choosecard",
+    "path":"sprites/spr_choosecard/spr_choosecard.yy",
   },
   "spriteMaskId":null,
   "visible":true,
