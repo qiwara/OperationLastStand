@@ -68,12 +68,7 @@ if (global.game_state == GameState.COMBAT) {
 
 switch (global.game_state) {
     case GameState.WORKSHOP:
-        // A centered panel keeps every workshop message within the visible GUI.
-        draw_set_alpha(0.88)
-        draw_set_color(c_black)
-        draw_rectangle(screen_margin, screen_margin,
-            gui_width - screen_margin, gui_height - screen_margin, false)
-        draw_set_alpha(1)
+        // Keep the room's workshop artwork visible behind the choice interface.
         draw_set_halign(fa_center)
         draw_set_valign(fa_top)
 
@@ -93,7 +88,7 @@ switch (global.game_state) {
                 + " (press 1, 2, or 3)"
             draw_set_color(c_yellow)
         } else if (array_length(global.workshop_options) > 0) {
-            workshop_heading = "Choose one blueprint - press 1, 2, or 3"
+            workshop_heading = "Choose a blueprint - click a card or press 1, 2, or 3"
             draw_set_color(c_white)
         }
 

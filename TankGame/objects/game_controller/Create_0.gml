@@ -16,5 +16,11 @@ scr_wave_start(1)
 
 global.workshop_options = []
 global.workshop_needs_slot = false
+global.workshop_pending_choice = -1
 // Prepare the workshop state before the first wave can be cleared.
 scr_workshop_roll_options()
+
+// The player persists between rooms; create it once at the start of a run.
+if (!instance_exists(obj_player)) {
+    instance_create_layer(room_width / 2, room_height / 2, "Instances", obj_player)
+}

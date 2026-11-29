@@ -41,7 +41,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.16",
+    "IDEVersion":"2026.1.0.27",
   },
   "name":"TankGame",
   "resources":[
@@ -66,7 +66,9 @@
     {"id":{"name":"obj_test2","path":"objects/obj_test2/obj_test2.yy",},},
     {"id":{"name":"obj_trap","path":"objects/obj_trap/obj_trap.yy",},},
     {"id":{"name":"obj_turret","path":"objects/obj_turret/obj_turret.yy",},},
-    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"Combat","path":"rooms/Combat/Combat.yy",},},
+    {"id":{"name":"MainMenu","path":"rooms/MainMenu/MainMenu.yy",},},
+    {"id":{"name":"Workshop","path":"rooms/Workshop/Workshop.yy",},},
     {"id":{"name":"scr_ability_system","path":"scripts/scr_ability_system/scr_ability_system.yy",},},
     {"id":{"name":"scr_enemy_tank_functions","path":"scripts/scr_enemy_tank_functions/scr_enemy_tank_functions.yy",},},
     {"id":{"name":"scr_game_state","path":"scripts/scr_game_state/scr_game_state.yy",},},
@@ -115,7 +117,9 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"Combat","path":"rooms/Combat/Combat.yy",},},
+    {"roomId":{"name":"Workshop","path":"rooms/Workshop/Workshop.yy",},},
+    {"roomId":{"name":"MainMenu","path":"rooms/MainMenu/MainMenu.yy",},},
   ],
   "templateType":null,
   "TextureGroups":[
