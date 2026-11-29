@@ -11,16 +11,18 @@ function scr_ability_catalog() {
             name: "Ram Dash",
             type: "active",
             cooldown: 8,
-            description: "Dash forward and damage enemies in your path.",
-            effect: "dash"
+            description: "Damage enemies in your path.",
+            effect: "dash",
+            icon: spr_ram
         },
         {
             id: "emp",
             name: "EMP",
             type: "active",
             cooldown: 12,
-            description: "Disable all enemies for 5 seconds.",
-            effect: "emp"
+            description: "Freeze enemies for 5 seconds.",
+            effect: "emp",
+            icon: spr_empty
         },
         {
             id: "heavy_bullets",
@@ -29,7 +31,8 @@ function scr_ability_catalog() {
             cooldown: 0,
             description: "Double cannon damage.",
             effect: "damage_multiplier",
-            value: 2
+            value: 2,
+            icon: spr_heavybullet
         },
         {
             id: "reinforced_tracks",
@@ -38,7 +41,8 @@ function scr_ability_catalog() {
             cooldown: 0,
             description: "Increase movement speed by 50%.",
             effect: "speed_multiplier",
-            value: 1.5
+            value: 1.5,
+            icon: spr_reinforcedtracks
         }
     ]
 }
