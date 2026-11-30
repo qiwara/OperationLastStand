@@ -18,9 +18,9 @@ if (global.game_state == GameState.COMBAT) {
         - global.wave_spawned + instance_number(obj_enemy_parent)
     draw_text_transformed(center_x, screen_margin,
         "WAVE " + string(global.wave_number), ui_scale, ui_scale, 0)
-    draw_text_transformed(center_x, screen_margin + 42 * ui_scale,
+    draw_text_transformed(center_x, screen_margin + 60 * ui_scale,
         "ENEMIES LEFT: " + string(enemies_remaining),
-        0.65 * ui_scale, 0.65 * ui_scale, 0)
+        0.5 * ui_scale, 0.5 * ui_scale, 0)
 
     if (instance_exists(obj_player)) {
         // Anchor ability status at the lower left, away from the health bar.
