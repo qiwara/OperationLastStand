@@ -62,9 +62,9 @@ function scr_workshop_ui_refresh() {
                 "UI", obj_workshop_icon
             )
             icon.sprite_index = icon_sprite
-            // Scale the displayed icon independently from its source sprite.
-            icon.image_xscale = 0.9 * card_scale
-            icon.image_yscale = 0.9 * card_scale
+            // Scale the displayed icon relative to its source sprite.
+            icon.image_xscale = card_scale
+            icon.image_yscale =card_scale
         }
     }
 }
@@ -177,7 +177,7 @@ function scr_workshop_ui_draw() {
     draw_set_alpha(1)
 
     var title_text = "WAVE " + string(global.wave_number) + " CLEARED"
-    var title_y = screen_margin + 20 * ui_scale
+    var title_y = screen_margin + 30 * ui_scale
     var title_scale = min(1.25 * ui_scale,
         (gui_width - 2 * screen_margin) / string_width(title_text))
     var title_outline = 3 * ui_scale
@@ -214,10 +214,10 @@ function scr_workshop_ui_draw() {
 
     if (workshop_heading != "") {
         var heading_width = gui_width - 2 * screen_margin
-        var heading_scale = min(0.82 * ui_scale,
+        var heading_scale = min(0.70 * ui_scale,
             heading_width / string_width(workshop_heading))
         draw_text_transformed(center_x,
-            screen_margin + 78 * ui_scale + workshop_text_offset,
+            screen_margin + 115 * ui_scale + workshop_text_offset,
             workshop_heading, heading_scale, heading_scale, 0)
     }
 
