@@ -53,6 +53,7 @@
     {"id":{"name":"obj_enemy_parent","path":"objects/obj_enemy_parent/obj_enemy_parent.yy",},},
     {"id":{"name":"obj_enemyBullet","path":"objects/obj_enemyBullet/obj_enemyBullet.yy",},},
     {"id":{"name":"obj_ironclad","path":"objects/obj_ironclad/obj_ironclad.yy",},},
+    {"id":{"name":"obj_menu","path":"objects/obj_menu/obj_menu.yy",},},
     {"id":{"name":"obj_minesweeper","path":"objects/obj_minesweeper/obj_minesweeper.yy",},},
     {"id":{"name":"obj_obstacle_parent","path":"objects/obj_obstacle_parent/obj_obstacle_parent.yy",},},
     {"id":{"name":"obj_patroller","path":"objects/obj_patroller/obj_patroller.yy",},},
@@ -70,6 +71,7 @@
     {"id":{"name":"obj_workshop_icon","path":"objects/obj_workshop_icon/obj_workshop_icon.yy",},},
     {"id":{"name":"Combat","path":"rooms/Combat/Combat.yy",},},
     {"id":{"name":"MainMenu","path":"rooms/MainMenu/MainMenu.yy",},},
+    {"id":{"name":"Training","path":"rooms/Training/Training.yy",},},
     {"id":{"name":"Workshop","path":"rooms/Workshop/Workshop.yy",},},
     {"id":{"name":"scr_ability_system","path":"scripts/scr_ability_system/scr_ability_system.yy",},},
     {"id":{"name":"scr_enemy_tank_functions","path":"scripts/scr_enemy_tank_functions/scr_enemy_tank_functions.yy",},},
@@ -123,9 +125,10 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
+    {"roomId":{"name":"MainMenu","path":"rooms/MainMenu/MainMenu.yy",},},
     {"roomId":{"name":"Combat","path":"rooms/Combat/Combat.yy",},},
     {"roomId":{"name":"Workshop","path":"rooms/Workshop/Workshop.yy",},},
-    {"roomId":{"name":"MainMenu","path":"rooms/MainMenu/MainMenu.yy",},},
+    {"roomId":{"name":"Training","path":"rooms/Training/Training.yy",},},
   ],
   "templateType":null,
   "TextureGroups":[
