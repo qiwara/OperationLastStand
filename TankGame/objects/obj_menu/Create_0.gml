@@ -8,7 +8,6 @@ credits_title_scale = 1.5
 action_play = function() {
     room_goto(Training)
     room_goto(Combat)
-
 }
 
 action_credits = function() {

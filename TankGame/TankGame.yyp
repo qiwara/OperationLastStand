@@ -42,7 +42,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.16",
+    "IDEVersion":"2026.1.1.34",
   },
   "name":"TankGame",
   "resources":[
@@ -104,7 +104,6 @@
     {"id":{"name":"spr_ironclad_hull","path":"sprites/spr_ironclad_hull/spr_ironclad_hull.yy",},},
     {"id":{"name":"spr_ironclad_turret","path":"sprites/spr_ironclad_turret/spr_ironclad_turret.yy",},},
     {"id":{"name":"spr_laser","path":"sprites/spr_laser/spr_laser.yy",},},
-    {"id":{"name":"spr_laserbeam","path":"sprites/spr_laserbeam/spr_laserbeam.yy",},},
     {"id":{"name":"spr_lifesteal","path":"sprites/spr_lifesteal/spr_lifesteal.yy",},},
     {"id":{"name":"spr_lvl1bg","path":"sprites/spr_lvl1bg/spr_lvl1bg.yy",},},
     {"id":{"name":"spr_menubg","path":"sprites/spr_menubg/spr_menubg.yy",},},
