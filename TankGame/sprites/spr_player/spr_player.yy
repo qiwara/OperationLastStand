@@ -45,7 +45,7 @@
     ],
     "top":0,
   },
-  "origin":4,
+  "origin":9,
   "parent":{
     "name":"Player",
     "path":"folders/Sprites/Player.yy",
@@ -107,7 +107,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":72,
-    "yorigin":72,
+    "yorigin":78,
   },
   "swatchColours":null,
   "swfPrecision":0.5,

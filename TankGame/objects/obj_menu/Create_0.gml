@@ -6,7 +6,7 @@ title_scale = 1.5
 credits_title_scale = 1.5
 
 action_play = function() {
-    room_goto(rm_game)
+    room_goto(Training)
 }
 
 action_credits = function() {
@@ -34,6 +34,6 @@ current_y = room_height * 0.55
 button_spacing = 100
 title_y = room_height * 0.25
 buttons_start_y = room_height * 0.55
-credits_buttons_y = room_height - 80
+credits_buttons_y = room_height - 250
 
-credits_text = "Created by Your Name\nArt: Someone\nMusic: Someone Else"
+credits_text = "Created by We Tried\nLead Producer: Derek Wang\nDesigner: Qi Ye\nProgrammer: Gavin Bates\nArt: Dustin Ray\nMusic: "
