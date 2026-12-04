@@ -14,6 +14,11 @@ function scr_take_damage(target, damage_amount) {
         return -1
     }
 
+    if (target.object_index == obj_player and target.plating_shield) {
+        target.plating_shield = false
+        return target.hp
+    }
+
     target.hp = max(target.hp - damage_amount, 0)
     return target.hp
 }

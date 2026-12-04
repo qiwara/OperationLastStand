@@ -56,6 +56,13 @@ if (global.game_state == GameState.COMBAT) {
                 } else if (slot.type == "active") {
                     slot_label += " (READY)"
                 }
+
+                if (slot.effect == "plating_shield") {
+                    slot_label += obj_player.plating_shield ? " (ARMED)" : " (USED)"
+                } else if (slot.effect == "lifesteal") {
+                    slot_label += " (" + string(obj_player.kill_count) + "/"
+                        + string(obj_player.lifesteal_kills_needed) + ")"
+                }
             }
 
             var slot_y = panel_top + (slot_index + 0.5)

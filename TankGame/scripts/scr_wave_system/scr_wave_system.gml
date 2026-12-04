@@ -24,6 +24,10 @@ function scr_wave_start(_wave_number) {
     global.wave_spawn_interval = global.wave_config.spawn_interval
     global.wave_active_limit = global.wave_config.active_limit
     global.game_state = GameState.COMBAT
+
+    if (instance_exists(obj_player)) {
+        obj_player.plating_shield = obj_player.has_plating
+    }
 }
 
 /*

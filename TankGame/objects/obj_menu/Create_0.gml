@@ -6,7 +6,11 @@ title_scale = 1.5
 credits_title_scale = 1.5
 
 action_play = function() {
+<<<<<<< Updated upstream
     room_goto(Training)
+=======
+    room_goto(Combat)
+>>>>>>> Stashed changes
 }
 
 action_credits = function() {

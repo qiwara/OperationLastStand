@@ -43,7 +43,37 @@ function scr_ability_catalog() {
             effect: "speed_multiplier",
             value: 1.5,
             icon: spr_reinforcedtracks
-        }
+        },
+		{
+			id: "sturdy_plating",
+			name: "Sturdy Plating",
+			type: "passive",
+			cooldown: 0,
+			description: "Blocks one instance of damage each wave",
+			effect: "plating_shield",
+			icon: spr_sturdyplating
+		},
+		{
+			id: "laser_cannon",
+			name: "Laser Cannon",
+			type: "active",
+			cooldown: 6,
+			description: "Shoots a 60-damage ray in a straight line, passing through all enemies and walls",
+			effect: "laser",
+			value: 60,
+			icon: spr_laser
+		},
+		{
+			id: "lifesteal",
+			name: "Lifesteal",
+			type: "passive",
+			cooldown: 0,
+			description: "Each 5 enemy kills heals the tank by 20 health points",
+			effect: "lifesteal",
+			value: 20,
+			kills_needed: 5,
+			icon: spr_lifesteal
+		}
     ]
 }
 
@@ -82,6 +112,9 @@ function scr_ability_initialize(_player) {
     _player.ability_base_damage = _player.dmg
     _player.ability_base_min_speed = _player.minSpeed
     _player.ability_base_max_speed = _player.maxSpeed
+	_player.plating_shield = false
+	_player.kill_count = 0
+	scr_ability_rebuild_passives(_player)
 }
 
 /* 
@@ -125,6 +158,10 @@ function scr_ability_rebuild_passives(_player) {
     _player.dmg = _player.ability_base_damage
     _player.minSpeed = _player.ability_base_min_speed
     _player.maxSpeed = _player.ability_base_max_speed
+    _player.has_plating = false
+    _player.has_lifesteal = false
+    _player.lifesteal_heal = 0
+    _player.lifesteal_kills_needed = 0
 
     for (var i = 0; i < array_length(_player.ability_slots); i++) {
         var ability = _player.ability_slots[i]
@@ -142,7 +179,19 @@ function scr_ability_rebuild_passives(_player) {
                 _player.minSpeed *= ability.value
                 _player.maxSpeed *= ability.value
                 break
+            case "plating_shield":
+                _player.has_plating = true
+                break
+            case "lifesteal":
+                _player.has_lifesteal = true
+                _player.lifesteal_heal = ability.value
+                _player.lifesteal_kills_needed = ability.kills_needed
+                break
         }
+    }
+
+    if (!_player.has_plating) {
+        _player.plating_shield = false
     }
 }
 
@@ -231,6 +280,30 @@ function scr_ability_activate_slot(_player, _slot) {
             }
             succeeded = true
             break
+
+        case "laser":
+            var laser_dir = point_direction(_player.x, _player.y, mouse_x, mouse_y)
+            var laser_len = room_width + room_height
+            var laser_end_x = _player.x + lengthdir_x(laser_len, laser_dir)
+            var laser_end_y = _player.y + lengthdir_y(laser_len, laser_dir)
+            var laser_hits = ds_list_create()
+            var hit_count = collision_line_list(
+                _player.x, _player.y, laser_end_x, laser_end_y,
+                obj_enemy_parent, true, true, laser_hits, false
+            )
+
+            for (var h = 0; h < hit_count; h++) {
+                scr_take_damage(laser_hits[| h], ability.value)
+            }
+            ds_list_destroy(laser_hits)
+
+            var beam = instance_create_depth(_player.x, _player.y, -1000, obj_laser)
+            beam.end_x = laser_end_x
+            beam.end_y = laser_end_y
+
+            audio_play_sound(snd_tankFiring, 1, false)
+            succeeded = true
+            break
     }
 
     if (succeeded) {
@@ -295,11 +368,24 @@ function scr_ability_first_empty(_player) {
 function scr_workshop_roll_options() {
     // Copy definitions into a temporary pool so this roll cannot repeat an ID.
     var catalog = scr_ability_catalog()
-    var pool = array_create(array_length(catalog))
+    var pool = []
     var options = []
 
     for (var i = 0; i < array_length(catalog); i++) {
-        pool[i] = catalog[i]
+        var owned = false
+
+        if (instance_exists(obj_player)) {
+            for (var s = 0; s < array_length(obj_player.ability_slots); s++) {
+                var equipped = obj_player.ability_slots[s]
+                if (!is_undefined(equipped) and equipped.id == catalog[i].id) {
+                    owned = true
+                }
+            }
+        }
+
+        if (!owned) {
+            array_push(pool, catalog[i])
+        }
     }
 
     repeat (min(3, array_length(pool))) {
