@@ -12,6 +12,15 @@ var _now  = _prev
 var _ch   = ""
 var _snd  = -1
 
+// The skip button uses room coordinates, like this object's Draw event.
+if (phase != "fading" and phase != "done"
+    and mouse_check_button_pressed(mb_left)
+    and point_in_rectangle(mouse_x, mouse_y,
+        room_width - 240, 32, room_width - 32, 88)) {
+    audio_sound_gain(tutorial_music, 0, fade_time * 1000)
+    phase = "fading"
+}
+
 switch (phase) {
     case "slide_in":
         panel_t = min(panel_t + _dt / 0.45, 1)

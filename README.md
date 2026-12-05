@@ -25,6 +25,7 @@ You will need to fend off waves of enemies, each with their own combat tactics. 
 * Choose a workshop blueprint or replacement slot - ```1```, ```2```, ```3```
 * Restart after game ends - ```R```
 * Start the next wave from the workshop - ```Enter```
+* Skip the tutorial - Click **Skip Tutorial** in the upper-right corner
 
 ## Game Walkthrough
 * Game Mechanics
