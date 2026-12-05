@@ -10,8 +10,8 @@ function scr_ability_catalog() {
             id: "ram_dash",
             name: "Ram Dash",
             type: "active",
-            cooldown: 8,
-            description: "Dash forward and do 20 DMG.",
+            cooldown: 6,
+            description: "Dash forward and do 40 DMG.",
             effect: "dash",
             icon: spr_ram
         },
@@ -19,7 +19,7 @@ function scr_ability_catalog() {
             id: "emp",
             name: "EMP",
             type: "active",
-            cooldown: 12,
+            cooldown: 8,
             description: "Freeze enemies for 5 seconds.",
             effect: "emp",
             icon: spr_emp
@@ -57,7 +57,7 @@ function scr_ability_catalog() {
 			id: "laser_cannon",
 			name: "Laser Cannon",
 			type: "active",
-			cooldown: 6,
+			cooldown: 12,
 			description: "Shoot a 60 DMG penetrating ray",
 			effect: "laser",
 			value: 60,

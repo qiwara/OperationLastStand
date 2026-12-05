@@ -18,7 +18,7 @@ You will need to fend off waves of enemies, each with their own combat tactics. 
 * Move Forward - ```W```
 * Move Backwards - ```S```
 * Turn left - ```A```
-* Turn left - ```D```
+* Turn right - ```D```
 * Turret Direction - Mouse
 * Shoot - ```LMB```
 * Use ability slots 1-3 - ```Q```, ```E```, ```Space```
@@ -34,6 +34,22 @@ You will need to fend off waves of enemies, each with their own combat tactics. 
   * Defeat Enemies: Use your cannon to shoot at enemies to secure your safety
   * Survive Waves: Enemies spawn in groups from the edges of the arena. The active enemy count is capped, and each cleared wave adds more enemies.
   * Continue: Once every enemy in a wave is defeated, choose one of the three offered blueprints. After equipping it, press ```Enter``` on the workshop screen to begin the next wave. Press ```R``` there to restart the run.
+
+## Abilities
+
+After each wave, choose one of three blueprints in the workshop. Your first three choices fill open slots automatically. Once all three slots are full, choose a slot to replace. Active abilities use `Q`, `E`, and `Space` for slots 1, 2, and 3; passives work automatically.
+
+| Ability | Type | Effect |
+| --- | --- | --- |
+| Ram Dash | Active; 6-second cooldown | Dash up to 200 pixels in the tank's facing direction, stopping at a trap or room edge. Deal 40 damage to each enemy crossed. |
+| EMP | Active; 8-second cooldown | Stun all enemies currently in the arena for 5 seconds. |
+| Laser Cannon | Active; 12-second cooldown | Fire toward the mouse and deal 60 damage to each enemy along the beam. |
+| Heavy Bullets | Passive | Double regular cannon damage from 20 to 40 with one copy. |
+| Reinforced Tracks | Passive | Increase forward and reverse speed limits by 50% with one copy. |
+| Sturdy Plating | Passive | Block one hit per equipped copy at the start of each wave. The shield icon shows while a charge remains and disappears when all charges are used. |
+| Lifesteal | Passive | Restore 20 HP every five enemy deaths, up to the player's 100 HP maximum. |
+
+Duplicate passives can occupy separate slots. Extra copies of Heavy Bullets and Reinforced Tracks add their bonuses from the base stats; Sturdy Plating adds one shield charge per copy; Lifesteal adds 20 healing per copy at the five-kill threshold.
 
 ## Cheat Codes
 Note: Cheats are for testing purposes
