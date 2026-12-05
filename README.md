@@ -72,5 +72,7 @@ Note: Cheats are for testing purposes
 
 - “Giant Explosion 3.” [ProductionCrate](https://www.productioncrate.com/search/explosion?main_category=sfx)
 
+- Main menu music, combat music, workshop music created by Dustin Ray
+  
 ## Acknowledgments
 * Created for ITCS-4230 at UNCC Fall 2026
