@@ -22,7 +22,7 @@ function scr_ability_catalog() {
             cooldown: 12,
             description: "Freeze enemies for 5 seconds.",
             effect: "emp",
-            icon: spr_empty
+            icon: spr_emp
         },
         {
             id: "heavy_bullets",
@@ -112,7 +112,7 @@ function scr_ability_initialize(_player) {
     _player.ability_base_damage = _player.dmg
     _player.ability_base_min_speed = _player.minSpeed
     _player.ability_base_max_speed = _player.maxSpeed
-	_player.plating_shield = false
+	_player.plating_shield = 0
 	_player.kill_count = 0
 	scr_ability_rebuild_passives(_player)
 }
@@ -154,11 +154,11 @@ function scr_ability_equip(_player, _slot, _ability_id) {
 		@_player: The target player instance
 */
 function scr_ability_rebuild_passives(_player) {
-    // Reset first, then apply currently equipped passives once each.
-    _player.dmg = _player.ability_base_damage
-    _player.minSpeed = _player.ability_base_min_speed
-    _player.maxSpeed = _player.ability_base_max_speed
+    // Reset first, then apply every equipped passive, including repeats.
+    var damage_bonus = 0
+    var speed_bonus = 0
     _player.has_plating = false
+    _player.plating_charges = 0
     _player.has_lifesteal = false
     _player.lifesteal_heal = 0
     _player.lifesteal_kills_needed = 0
@@ -173,26 +173,27 @@ function scr_ability_rebuild_passives(_player) {
 
         switch (ability.effect) {
             case "damage_multiplier":
-                _player.dmg *= ability.value
+                damage_bonus += ability.value - 1
                 break
             case "speed_multiplier":
-                _player.minSpeed *= ability.value
-                _player.maxSpeed *= ability.value
+                speed_bonus += ability.value - 1
                 break
             case "plating_shield":
                 _player.has_plating = true
+                _player.plating_charges += 1
                 break
             case "lifesteal":
                 _player.has_lifesteal = true
-                _player.lifesteal_heal = ability.value
+                _player.lifesteal_heal += ability.value
                 _player.lifesteal_kills_needed = ability.kills_needed
                 break
         }
     }
 
-    if (!_player.has_plating) {
-        _player.plating_shield = false
-    }
+    _player.dmg = _player.ability_base_damage * (1 + damage_bonus)
+    _player.minSpeed = _player.ability_base_min_speed * (1 + speed_bonus)
+    _player.maxSpeed = _player.ability_base_max_speed * (1 + speed_bonus)
+    _player.plating_shield = min(_player.plating_shield, _player.plating_charges)
 }
 
 /*
@@ -372,20 +373,7 @@ function scr_workshop_roll_options() {
     var options = []
 
     for (var i = 0; i < array_length(catalog); i++) {
-        var owned = false
-
-        if (instance_exists(obj_player)) {
-            for (var s = 0; s < array_length(obj_player.ability_slots); s++) {
-                var equipped = obj_player.ability_slots[s]
-                if (!is_undefined(equipped) and equipped.id == catalog[i].id) {
-                    owned = true
-                }
-            }
-        }
-
-        if (!owned) {
-            array_push(pool, catalog[i])
-        }
+        array_push(pool, catalog[i])
     }
 
     repeat (min(3, array_length(pool))) {

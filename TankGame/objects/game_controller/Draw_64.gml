@@ -23,52 +23,63 @@ if (global.game_state == GameState.COMBAT) {
         0.5 * ui_scale, 0.5 * ui_scale, 0)
 
     if (instance_exists(obj_player)) {
-        // Anchor ability status at the lower left, away from the health bar.
-        var slot_keys = ["Q", "E", "SPACE"]
-        var panel_width = min(470 * ui_scale, gui_width - 2 * screen_margin)
-        var panel_height = 126 * ui_scale
-        var panel_left = screen_margin
-        var panel_top = gui_height - panel_height - screen_margin
+        var slot_keys = ["Q:", "E:", "Space:"]
+        var icon_size = 64 * ui_scale
+        var label_scale = 0.68 * ui_scale
+        var label_gap = 10 * ui_scale
+        var row_gap = 10 * ui_scale
 
-        draw_set_alpha(0.72)
-        draw_set_color(c_black)
-        draw_rectangle(panel_left, panel_top,
-            panel_left + panel_width, panel_top + panel_height, false)
-        draw_set_alpha(1)
-        draw_set_color(c_white)
-        draw_set_halign(fa_left)
-        draw_set_valign(fa_middle)
+        var slot_count = array_length(obj_player.ability_slots)
+        var column_height = slot_count * icon_size + (slot_count - 1) * row_gap
+        var column_top = gui_height - screen_margin - column_height
+        var label_x = screen_margin
 
-        for (var slot_index = 0;
-            slot_index < array_length(obj_player.ability_slots);
-            slot_index++) {
+        for (var slot_index = 0; slot_index < slot_count; slot_index++) {
             var slot = obj_player.ability_slots[slot_index]
-            var slot_label = slot_keys[slot_index] + ": empty"
+            var icon_top = column_top + slot_index * (icon_size + row_gap)
+            var row_y = icon_top + icon_size / 2
+            var slot_x = label_x
+                + string_width(slot_keys[slot_index]) * label_scale + label_gap
 
-            if (!is_undefined(slot)) {
-                slot_label = slot_keys[slot_index] + ": " + slot.name
-                var cooldown_seconds = obj_player.ability_cooldowns[slot_index]
-                    / room_speed
+            draw_set_color(c_white)
+            draw_set_halign(fa_left)
+            draw_set_valign(fa_middle)
+            draw_text_transformed(label_x, row_y, slot_keys[slot_index],
+                label_scale, label_scale, 0)
 
-                if (cooldown_seconds > 0) {
-                    slot_label += " (" + string_format(cooldown_seconds, 1, 1)
-                        + "s)"
-                } else if (slot.type == "active") {
-                    slot_label += " (READY)"
+            var icon_sprite = is_undefined(slot) ? spr_empty : slot.icon
+            var icon_scale_x = icon_size / sprite_get_width(icon_sprite)
+            var icon_scale_y = icon_size / sprite_get_height(icon_sprite)
+
+            draw_sprite_ext(icon_sprite, 0,
+                slot_x + sprite_get_xoffset(icon_sprite) * icon_scale_x,
+                icon_top + sprite_get_yoffset(icon_sprite) * icon_scale_y,
+                icon_scale_x, icon_scale_y, 0, c_white, 1)
+
+            if (!is_undefined(slot) and obj_player.ability_cooldowns[slot_index] > 0) {
+                var cooldown_text = string_format(
+                    obj_player.ability_cooldowns[slot_index] / room_speed, 1, 1
+                )
+                var cooldown_x = slot_x + icon_size / 2
+                var cooldown_outline = 2 * ui_scale
+
+                draw_set_halign(fa_center)
+                draw_set_color(c_black)
+                for (var outline_x = -1; outline_x <= 1; outline_x++) {
+                    for (var outline_y = -1; outline_y <= 1; outline_y++) {
+                        if (outline_x != 0 or outline_y != 0) {
+                            draw_text_transformed(
+                                cooldown_x + outline_x * cooldown_outline,
+                                row_y + outline_y * cooldown_outline,
+                                cooldown_text, label_scale, label_scale, 0
+                            )
+                        }
+                    }
                 }
-
-                if (slot.effect == "plating_shield") {
-                    slot_label += obj_player.plating_shield ? " (ARMED)" : " (USED)"
-                } else if (slot.effect == "lifesteal") {
-                    slot_label += " (" + string(obj_player.kill_count) + "/"
-                        + string(obj_player.lifesteal_kills_needed) + ")"
-                }
+                draw_set_color(c_white)
+                draw_text_transformed(cooldown_x, row_y,
+                    cooldown_text, label_scale, label_scale, 0)
             }
-
-            var slot_y = panel_top + (slot_index + 0.5)
-                * (panel_height / 3)
-            draw_text_transformed(panel_left + 14 * ui_scale, slot_y,
-                slot_label, 0.68 * ui_scale, 0.68 * ui_scale, 0)
         }
     }
 }
