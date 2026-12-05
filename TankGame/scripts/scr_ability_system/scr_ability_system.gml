@@ -228,7 +228,7 @@ function scr_ability_activate_slot(_player, _slot) {
     switch (ability.effect) {
         case "dash":
             // Move in short increments so the tank stops before a solid obstacle.
-            var dash_distance = 180
+            var dash_distance = 200
             var dash_direction = _player.direction
             var destination_x = _player.x
             var destination_y = _player.y
