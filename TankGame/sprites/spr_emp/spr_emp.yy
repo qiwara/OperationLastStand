@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"UI",
-    "path":"folders/Sprites/UI.yy",
+    "name":"Ability Icons",
+    "path":"folders/Sprites/UI/Ability Icons.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

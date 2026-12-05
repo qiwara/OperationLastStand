@@ -19,61 +19,6 @@ dialog_bottom = 56
 header_text  = "HEADQUARTERS"
 header_color = make_color_rgb(47, 150, 80)
 dialog_color = make_color_rgb(98, 217, 133)
-depth = -10000
-
-codec_sprite = spr_intro
-codec_frame  = 0
-codec_fps    = 9
-
-panel_width  = 384
-unit         = panel_width / 192
-sprite_scale = panel_width / sprite_get_width(codec_sprite)
-
-header_x      = 72
-header_y      = 13
-header_right  = 168
-dialog_x      = 67
-dialog_y      = 29
-dialog_right  = 176
-dialog_bottom = 56
-
-header_text  = "HEADQUARTERS"
-header_color = make_color_rgb(47, 150, 80)
-dialog_color = make_color_rgb(98, 217, 133)
-header_scale = 1
-dialog_scale = 1
-line_spacing = 1.25
-type_speed   = 28
-
-steps = [
-    { text: "Welcome to the training grounds, commander", wait: "time", hold: 1.8, linger: 0 },
-    { text: "Use WASD or arrow keys to move around", wait: "move", hold: 0, linger: 0.8 },
-    { text: "Great job! Now onto the next part,", wait: "time", hold: 2, linger: 0 },
-    { text: "Left click to shoot a bullet", wait: "click", hold: 0, linger: 0.8 },
-    { text: "Fantastic job! You are ready for combat", wait: "time", hold: 2, linger: 0 },
-    { text: "Good luck, commander", wait: "time", hold: 2, linger: 0 }
-]
-depth = -10000
-
-codec_sprite = spr_intro
-codec_frame  = 0
-codec_fps    = 9
-
-panel_width  = 576
-unit         = panel_width / 192
-sprite_scale = panel_width / sprite_get_width(codec_sprite)
-
-header_x      = 72
-header_y      = 13
-header_right  = 168
-dialog_x      = 67
-dialog_y      = 29
-dialog_right  = 176
-dialog_bottom = 56
-
-header_text  = "HEADQUARTERS"
-header_color = make_color_rgb(47, 150, 80)
-dialog_color = make_color_rgb(98, 217, 133)
 header_scale = 1
 dialog_scale = 1
 line_spacing = 1.25
