@@ -2,6 +2,9 @@
 audio_falloff_set_model(audio_falloff_linear_distance)
 audio_channel_num(8)
 
+music_id = -1
+music_track = -1
+
 scr_workshop_ui_init()
 
 // A new room run always begins in combat. The GameState enum is declared in

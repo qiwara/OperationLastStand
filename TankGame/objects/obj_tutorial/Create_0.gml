@@ -109,7 +109,7 @@ header_draw_scale = 1
 
 tutorial_music = audio_play_sound(snd_tutorial, 1, true)
 audio_sound_gain(tutorial_music, 0, 0)
-audio_sound_gain(tutorial_music, 0.7, 2500)
+audio_sound_gain(tutorial_music, 0.38, 2500)
 
 wrap_text = function(_str, _maxw, _scale) {
     draw_set_font(fnt_pixel)

@@ -14,7 +14,6 @@ draw_set_alpha(1)
 
 if (global.game_state == GameState.COMBAT) {
     // Keep wave status at the top center of the screen.
-	audio_play_sound(snd_level1, 1, true)
     var enemies_remaining = global.wave_enemy_total
         - global.wave_spawned + instance_number(obj_enemy_parent)
     draw_text_transformed(center_x, screen_margin,
@@ -88,7 +87,6 @@ if (global.game_state == GameState.COMBAT) {
 switch (global.game_state) {
     case GameState.WORKSHOP:
         scr_workshop_ui_draw()
-		audio_play_sound(snd_workshop, 1, true)
         break
 
     case GameState.GAME_OVER:

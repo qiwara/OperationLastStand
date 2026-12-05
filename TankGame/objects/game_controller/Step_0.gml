@@ -95,3 +95,19 @@ switch (global.game_state) {
         }
         break
 }
+
+// Use one music instance for the current phase, including room transitions.
+var desired_track = -1
+if (global.game_state == GameState.COMBAT) desired_track = snd_level1
+else if (global.game_state == GameState.WORKSHOP) desired_track = snd_workshop
+
+if (desired_track != music_track) {
+    if (music_id != -1) audio_stop_sound(music_id)
+    music_id = -1
+    music_track = desired_track
+    if (desired_track != -1) {
+        music_id = audio_play_sound(desired_track, 1, true)
+        // Match the measured average loudness of the menu and tutorial music.
+        audio_sound_gain(music_id, desired_track == snd_level1 ? 0.44 : 0.33, 0)
+    }
+}

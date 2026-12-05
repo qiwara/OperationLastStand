@@ -11,7 +11,7 @@ function scr_ability_catalog() {
             name: "Ram Dash",
             type: "active",
             cooldown: 8,
-            description: "Damage enemies in your path.",
+            description: "Dash forward and do 20 DMG.",
             effect: "dash",
             icon: spr_ram
         },
@@ -39,7 +39,7 @@ function scr_ability_catalog() {
             name: "Reinforced Tracks",
             type: "passive",
             cooldown: 0,
-            description: "Increase movement speed by 50%.",
+            description: "Increase speed by 50%.",
             effect: "speed_multiplier",
             value: 1.5,
             icon: spr_reinforcedtracks
@@ -49,7 +49,7 @@ function scr_ability_catalog() {
 			name: "Sturdy Plating",
 			type: "passive",
 			cooldown: 0,
-			description: "Blocks one instance of damage each wave",
+			description: "Blocks a hit each wave",
 			effect: "plating_shield",
 			icon: spr_sturdyplating
 		},
@@ -58,7 +58,7 @@ function scr_ability_catalog() {
 			name: "Laser Cannon",
 			type: "active",
 			cooldown: 6,
-			description: "Shoots a 60-damage ray in a straight line, passing through all enemies and walls",
+			description: "Shoot a 60 DMG penetrating ray",
 			effect: "laser",
 			value: 60,
 			icon: spr_laser
@@ -68,7 +68,7 @@ function scr_ability_catalog() {
 			name: "Lifesteal",
 			type: "passive",
 			cooldown: 0,
-			description: "Each 5 enemy kills heals the tank by 20 health points",
+			description: "Every 5 kills heals 20 HP",
 			effect: "lifesteal",
 			value: 20,
 			kills_needed: 5,

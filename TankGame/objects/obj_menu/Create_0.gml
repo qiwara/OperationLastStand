@@ -25,7 +25,7 @@ start_fade = function(_target, _seconds, _callback = undefined) {
 
 music_id = audio_play_sound(snd_mainmenu, 1, true)
 audio_sound_gain(music_id, 0, 0)
-audio_sound_gain(music_id, 1, 4000)
+audio_sound_gain(music_id, 0.46, 4000)
 
 action_play = function() {
     audio_sound_gain(music_id, 0, 3000)
