@@ -7,8 +7,11 @@ if (state == "main") {
     draw_text_transformed(room_width / 2, title_y, title_text, title_scale, title_scale, 0)
 }
 else {
-    draw_text_transformed(room_width / 2, title_y, "CREDITS", credits_title_scale, credits_title_scale, 0)
-    draw_text(room_width / 2, room_height / 2, credits_text)
+    draw_text_transformed(room_width / 2, credits_title_y, "CREDITS", credits_title_scale, credits_title_scale, 0)
+
+    draw_set_valign(fa_top)
+    draw_text_ext(room_width / 2, credits_text_y, credits_text, string_height("M") * credits_line_spacing, credits_wrap_width)
+    draw_set_valign(fa_middle)
 }
 
 var i = 0
@@ -17,13 +20,20 @@ repeat (array_length(current_buttons)) {
 
     if (i == selected) {
         draw_set_color(c_yellow)
-        draw_text(room_width / 2, _y, "> " + current_buttons[i].label + " <")
+        draw_text(current_x, _y, "> " + current_buttons[i].label + " <")
     }
     else {
         draw_set_color(c_white)
-        draw_text(room_width / 2, _y, current_buttons[i].label)
+        draw_text(current_x, _y, current_buttons[i].label)
     }
     i++
+}
+
+if (fade_alpha > 0) {
+    draw_set_alpha(fade_alpha)
+    draw_set_color(c_black)
+    draw_rectangle(0, 0, room_width, room_height, false)
+    draw_set_alpha(1)
 }
 
 draw_set_font(-1)
