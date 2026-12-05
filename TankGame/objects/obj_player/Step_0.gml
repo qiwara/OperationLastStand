@@ -11,6 +11,14 @@ if (global.game_state != GameState.COMBAT) {
 // Tick ability cooldowns and read active ability keybinds during combat only.
 scr_ability_update(id)
 
+if (scr_ability_update_dash(id)) {
+    // Built-in motion must not add movement beyond the dash distance.
+    speed = 0
+    image_speed = 0.35
+    turret_angle = point_direction(x, y, mouse_x, mouse_y) - 90
+    exit
+}
+
 if (keyboard_check(ord("W")) or keyboard_check(vk_up)) {
 	speed += accelerationVar;
 }

@@ -114,6 +114,8 @@ function scr_ability_initialize(_player) {
     _player.ability_base_max_speed = _player.maxSpeed
 	_player.plating_shield = 0
 	_player.kill_count = 0
+    _player.dash_remaining = 0
+    _player.dash_hit_ids = []
 	scr_ability_rebuild_passives(_player)
 }
 
@@ -227,50 +229,11 @@ function scr_ability_activate_slot(_player, _slot) {
     // Each effect handler performs one action and reports whether it succeeded.
     switch (ability.effect) {
         case "dash":
-            // Move in short increments so the tank stops before a solid obstacle.
-            var dash_distance = 200
-            var dash_direction = _player.direction
-            var destination_x = _player.x
-            var destination_y = _player.y
-            var traveled = 0
-
-            while (traveled < dash_distance) {
-                var next_distance = min(traveled + 8, dash_distance)
-                var next_x = clamp(
-                    _player.x + lengthdir_x(next_distance, dash_direction),
-                    24, room_width - 24
-                )
-                var next_y = clamp(
-                    _player.y + lengthdir_y(next_distance, dash_direction),
-                    24, room_height - 24
-                )
-
-                if (place_meeting(next_x, next_y, obj_trap)) {
-                    break
-                }
-
-                destination_x = next_x
-                destination_y = next_y
-                traveled = next_distance
-            }
-
-            var dash_start_x = _player.x
-            var dash_start_y = _player.y
-
-            // Damage every enemy crossed by the dash, not just the first one.
-            for (var enemy_index = 0;
-                enemy_index < instance_number(obj_enemy_parent);
-                enemy_index++) {
-                var enemy = instance_find(obj_enemy_parent, enemy_index)
-
-                if (collision_line(dash_start_x, dash_start_y,
-                    destination_x, destination_y, enemy, true, true)) {
-                    scr_take_damage(enemy, 40)
-                }
-            }
-
-            _player.x = destination_x
-            _player.y = destination_y
+            // The player Step event moves the tank and deals contact damage.
+            _player.dash_remaining = 200
+            _player.dash_direction = _player.direction
+            _player.dash_hit_ids = []
+            _player.speed = 0
             succeeded = true
             break
 
@@ -333,6 +296,59 @@ function scr_ability_update(_player) {
             scr_ability_activate_slot(_player, i + 1)
         }
     }
+}
+
+/* Move an active dash in visible steps and damage enemies actually crossed. */
+function scr_ability_update_dash(_player) {
+    if (_player.dash_remaining <= 0) return false
+
+    var start_x = _player.x
+    var start_y = _player.y
+    var edge_margin = sqrt(
+        sqr(sprite_get_width(_player.sprite_index) * abs(_player.image_xscale) / 4)
+        + sqr(sprite_get_height(_player.sprite_index) * abs(_player.image_yscale) / 4)
+    )
+    var moved = 0
+
+    // Small collision checks prevent skipping a trap during the dash.
+    repeat (min(4, ceil(_player.dash_remaining / 8))) {
+        var step_length = min(8, _player.dash_remaining)
+        var next_x = _player.x + lengthdir_x(step_length, _player.dash_direction)
+        var next_y = _player.y + lengthdir_y(step_length, _player.dash_direction)
+
+        if (next_x < edge_margin or next_x > room_width - edge_margin
+            or next_y < edge_margin or next_y > room_height - edge_margin
+            or place_meeting(next_x, next_y, obj_trap)) {
+            _player.dash_remaining = 0
+            break
+        }
+
+        _player.x = next_x
+        _player.y = next_y
+        _player.dash_remaining -= step_length
+        moved += step_length
+    }
+
+    if (moved > 0) {
+        for (var enemy_index = 0; enemy_index < instance_number(obj_enemy_parent); enemy_index++) {
+            var enemy = instance_find(obj_enemy_parent, enemy_index)
+            var already_hit = false
+            for (var hit_index = 0; hit_index < array_length(_player.dash_hit_ids); hit_index++) {
+                if (_player.dash_hit_ids[hit_index] == enemy.id) {
+                    already_hit = true
+                    break
+                }
+            }
+            if (!already_hit and collision_line(start_x, start_y, _player.x, _player.y,
+                enemy, true, true)) {
+                scr_take_damage(enemy, 40)
+                array_push(_player.dash_hit_ids, enemy.id)
+            }
+        }
+    }
+
+    if (_player.dash_remaining <= 0) _player.dash_hit_ids = []
+    return true
 }
 
 /* 
