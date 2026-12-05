@@ -26,7 +26,7 @@ function scr_wave_start(_wave_number) {
     global.game_state = GameState.COMBAT
 
     if (instance_exists(obj_player)) {
-        obj_player.plating_shield = obj_player.has_plating
+        obj_player.plating_shield = obj_player.plating_charges
     }
 }
 
