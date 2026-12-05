@@ -1,5 +1,6 @@
 state = "main"
 selected = 0
+audio_play_sound(snd_mainmenu, 1, true)
 
 title_text = "Operation Last Stand"
 title_scale = 1.5
